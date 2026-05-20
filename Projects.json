@@ -1,0 +1,26 @@
+{
+    "projects": [
+        {
+            "change": 548515722,
+            "customer": {
+                "address": "Budapest, Bajmóci utca 15.",
+                "name": ""
+            },
+            "exo": {
+            },
+            "file": "C:/Users/reMac/Documents/Loxone/Loxone Config/Projects/basic_20260519_17.1.4.29.Loxone",
+            "ms": {
+                "addr": "",
+                "name": "Asztal 4",
+                "serial": "504F94A09499",
+                "type": 2
+            },
+            "name": "Basic",
+            "storage": 0,
+            "type": 0,
+            "uuid": "20b0219a-0398-3fd6-ffff5f78e2b191bb",
+            "version": 17010429
+        }
+    ],
+    "v": 1
+}
