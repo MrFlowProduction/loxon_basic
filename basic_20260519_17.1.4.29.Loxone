@@ -1,6 +1,6 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<ControlList Version="267" LxAV="84" NextObj="111" NextConst="1" NextNote="1" NextMem="10">
-	<C Type="Document" V="17010429" U="20b0219a-0398-3fd6-ffff5f78e2b191bb" Title="Basic" ConfigVersion="17010429" PaperFormat="2" SPSfreq="100" OpenIsHigh="false" Date="2026-05-20 15:20:34" CDate="" BDate="" DateS="548515234" Street="Bajmóci utca 15." Town="Budapest" PostCode="1118" Ctry="HU" Latitude="47.481777" Longitude="19.027813" SL="122" Timezone="Europe/Vienna" Timeserver="" Logo="" uuidNotifications="20b0219a-0397-3fd2-ffff5f78e2b191bb" uuidFavSeq="20b0219a-0397-3fd4-ffff5f78e2b191bb" uuidFavCol="20b0219a-0397-3fd5-ffff5f78e2b191bb" FC="hsv(25,96,50);hsv(24,95,80);hsv(337,94,50);hsv(251,86,76)" uuidTime="20b0219a-0397-3fd3-ffff5f78e2b191bb" UnitPrecipitation="1" Currency="€" UpdTime="120" AUE="true" DeviceTelemetry="true" CrashL="true" Geo="3" NumO="475" APPKEY="8E6B8401A43D347680611F2C925A5711" APPID="74495E">
+<ControlList Version="267" LxAV="84" NextObj="138" NextConst="1" NextNote="1" NextMem="10">
+	<C Type="Document" V="17010429" U="20b0219a-0398-3fd6-ffff5f78e2b191bb" Title="Basic" ConfigVersion="17010429" PaperFormat="2" SPSfreq="100" OpenIsHigh="false" Date="2026-05-20 16:33:14" CDate="" BDate="" DateS="548519594" Street="Bajmóci utca 15." Town="Budapest" PostCode="1118" Ctry="HU" Latitude="47.481777" Longitude="19.027813" SL="122" Timezone="Europe/Vienna" Timeserver="" Logo="" uuidNotifications="20b0219a-0397-3fd2-ffff5f78e2b191bb" uuidFavSeq="20b0219a-0397-3fd4-ffff5f78e2b191bb" uuidFavCol="20b0219a-0397-3fd5-ffff5f78e2b191bb" FC="hsv(25,96,50);hsv(24,95,80);hsv(337,94,50);hsv(251,86,76)" uuidTime="20b0219a-0397-3fd3-ffff5f78e2b191bb" UnitPrecipitation="1" Currency="€" UpdTime="120" AUE="true" DeviceTelemetry="true" CrashL="true" Geo="3" NumO="509" APPKEY="8E6B8401A43D347680611F2C925A5711" APPID="74495E">
 		<HP H="" Sc="-2" S="WGpiqX5LbyaIrGD1MuWTTyrxvlVqUpqf" Alg="1"/>
 		<C Type="LoxCaption" V="175" U="20b0219a-0398-3fd8-ffff5f78e2b191bb" Title="Ikonok" Cl="0,0,0" WF="16384" CaptionType="5" SubType="5"/>
 		<C Type="CategoryCaption" V="175" U="20b0219a-0398-3fda-ffff5f78e2b191bb" Title="Kategóriák" WF="16384">
@@ -250,6 +250,22 @@
 				<IoData Cr="20b0219a-03a9-4146-ffff5f78e2b191bb" Pr="20b0219a-0399-40e2-ffff5f78e2b191bb"/>
 				<Display StateOnly="true"/>
 			</C>
+			<C Type="Mode" V="175" U="20b1bdc4-0153-0967-ffff5f78e2b191bb" Title="Fagyvédelem" Cl="238,238,238" Nio="2" WF="16400" Mode="-1002">
+				<Co K="I" Nc="1" U="20b1bdc4-0153-0965-00ff3dd64c9a5132">
+					<In Input="20b1bdc4-0154-096a-01ff3dd64c9a5132"/>
+				</Co>
+				<Co K="Q" U="20b1bdc4-0153-0966-01ff3dd64c9a5132"/>
+				<IoData Cr="20b0219a-039c-40ee-ffff5f78e2b191bb" Pr="20b0219a-0399-40e2-ffff5f78e2b191bb"/>
+				<Display StateOnly="true"/>
+			</C>
+			<C Type="Mode" V="175" U="20b1bdc4-019b-09b5-ffff5f78e2b191bb" Title="Viharvédelem" Cl="238,238,238" Nio="2" WF="16400" Mode="-1001">
+				<Co K="I" Nc="1" U="20b1bdc4-019b-09b3-00ff3dd64c9a5132">
+					<In Input="20b1bdc4-019b-09b8-01ff3dd64c9a5132"/>
+				</Co>
+				<Co K="Q" U="20b1bdc4-019b-09b4-01ff3dd64c9a5132"/>
+				<IoData Cr="20b0219a-039c-40ee-ffff5f78e2b191bb" Pr="20b0219a-0399-40e2-ffff5f78e2b191bb"/>
+				<Display StateOnly="true"/>
+			</C>
 		</C>
 		<C Type="CalendarCaption" V="175" U="20b0219a-0398-3fec-ffff5f78e2b191bb" Title="Időszakok" WF="16384">
 			<C Type="CalendarEntry" V="175" U="20b0219a-0399-40b6-ffff5f78e2b191bb" Title="Fűtés" Nio="2" WF="16384" CalType="10" Mode="4" Month="10" Day="1" Month2="4" Day2="30" WeekDayInMonth="1">
@@ -403,10 +419,10 @@
 				<Display StateOnly="true"/>
 				<IoData Cr="20b0219a-03a8-413a-ffff5f78e2b191bb" Pr="20b0219a-0399-40de-ffff5f78e2b191bb"/>
 			</C>
-			<C Type="WeatherData" IName="WDC1" V="175" U="20b0219a-03e1-4345-ffff5f78e2b191bb" Title="Hőmérséklet" Nio="1" WF="16384" WType="1" HzdType="FFFFFFFF" SLs="600" SLw="120">
+			<C Type="WeatherData" IName="WDC1" V="175" U="20b0219a-03e1-4345-ffff5f78e2b191bb" Title="Hőmérséklet" Cl="238,238,238" Nio="1" WF="16400" WType="1" HzdType="FFFFFFFF" SLs="600" SLw="120">
 				<Co K="AQ" U="20b0219a-03e1-4344-00ff686e3aaf70bf"/>
 				<Display Unit="&lt;v.1&gt;°" StateOnly="true"/>
-				<IoData Cr="20b0219a-03a8-413a-ffff5f78e2b191bb" Pr="20b0219a-0399-40de-ffff5f78e2b191bb"/>
+				<IoData Cr="20b0219a-03a8-413a-ffff5f78e2b191bb" Pr="20b0219a-0399-40e2-ffff5f78e2b191bb"/>
 			</C>
 			<C Type="WeatherData" IName="WDC3" V="175" U="20b0219a-03e1-4348-ffff5f78e2b191bb" Title="Relatív páratartalom" Nio="1" WF="16384" WType="3" HzdType="FFFFFFFF" SLs="600" SLw="120">
 				<Co K="AQ" U="20b0219a-03e1-4347-00ff686e3aaf70bf"/>
@@ -459,11 +475,13 @@
 		<C Type="LoxCaption" V="175" U="20b0219a-03a9-4159-ffff5f78e2b191bb" Title="Trust" Cl="0,0,0" WF="16384" CaptionType="19" SubType="19"/>
 		<C Type="LoxCaption" V="175" U="20b0219a-03a9-4157-ffff5f78e2b191bb" Title="Audio" Cl="0,0,0" WF="16384" CaptionType="14" SubType="14"/>
 		<C Type="GlobalStates" V="175" U="20b0219a-0399-406a-ffff5f78e2b191bb" Title="Változók" Cl="0,0,0" WF="16384" SpStates="20b0219a-0399-4061-ffff5f78e2b191bb,20b0219a-0399-4062-ffff5f78e2b191bb,20b0219a-0399-4063-ffff5f78e2b191bb,20b0219a-0399-4064-ffff5f78e2b191bb,20b0219a-0399-4065-ffff5f78e2b191bb,20b0219a-0399-4066-ffff5f78e2b191bb,20b0219a-0399-4067-ffff5f78e2b191bb,20b0219a-0399-4068-ffff5f78e2b191bb,20b0219a-0399-4069-ffff5f78e2b191bb">
-			<C Type="SysVar" IName="SYS1" V="175" U="20b0219a-03a9-4162-ffff5f78e2b191bb" Title="Külső hőmérséklet" Cl="0,0,0" Nio="3" EU="1" WF="6307840" source="20b0219a-03e1-433f-ffff5f78e2b191bb" MinVal="-80" MaxVal="150" SourceValHigh="10" DestValHigh="10">
-				<Co K="AI" U="20b0219a-03a9-415f-00ff686e3aaf70bf"/>
+			<C Type="SysVar" IName="SYS1" V="175" U="20b0219a-03a9-4162-ffff5f78e2b191bb" Title="Külső hőmérséklet" Cl="238,238,238" Nio="3" EU="1" WF="6307856" MinVal="-80" MaxVal="150" SourceValHigh="10" DestValHigh="10">
+				<Co K="AI" Nc="1" U="20b0219a-03a9-415f-00ff686e3aaf70bf">
+					<In Input="20b1bc37-010b-696d-01ff613ab793b326"/>
+				</Co>
 				<Co K="AQ" U="20b0219a-03a9-4160-01ff686e3aaf70bf"/>
 				<Co K="Q" U="20b0219a-03a9-4161-02ff686e3aaf70bf"/>
-				<IoData Cr="20b0219a-03a8-413a-ffff5f78e2b191bb" Pr="20b0219a-0399-40de-ffff5f78e2b191bb" St="4"/>
+				<IoData Cr="20b0219a-03a8-413a-ffff5f78e2b191bb" Pr="20b05ba6-0301-b2b3-ffff5f78e2b191bb" St="4"/>
 				<Display Unit="&lt;v.1&gt;°C" StateOnly="true"/>
 			</C>
 			<C Type="SysVar" IName="SYS2" V="175" U="20b0219a-03aa-4167-ffff5f78e2b191bb" Title="Külső páratartalom" Cl="0,0,0" Nio="3" EU="1" WF="6307840" SubType="1" source="20b0219a-03e1-433f-ffff5f78e2b191bb" MaxVal="100" SourceValHigh="10" DestValHigh="10">
@@ -473,11 +491,11 @@
 				<IoData Cr="20b0219a-03a8-413a-ffff5f78e2b191bb" Pr="20b0219a-0399-40de-ffff5f78e2b191bb" St="4"/>
 				<Display Unit="&lt;v.1&gt;%" StateOnly="true"/>
 			</C>
-			<C Type="SysVar" IName="SYS3" V="175" U="20b0219a-03aa-416c-ffff5f78e2b191bb" Title="Szélerő" Cl="0,0,0" Nio="3" EU="1" WF="6307840" SubType="2" source="20b0219a-03e1-433f-ffff5f78e2b191bb" MinVal="-1000" MaxVal="1000" SourceValHigh="10" DestValHigh="10">
+			<C Type="SysVar" IName="SYS3" V="175" U="20b0219a-03aa-416c-ffff5f78e2b191bb" Title="Szélerő" Cl="238,238,238" Nio="3" EU="1" WF="6307856" SubType="2" source="20b0219a-03e1-433f-ffff5f78e2b191bb" MinVal="-1000" MaxVal="1000" SourceValHigh="10" DestValHigh="10">
 				<Co K="AI" U="20b0219a-03aa-4169-00ff686e3aaf70bf"/>
 				<Co K="AQ" U="20b0219a-03aa-416a-01ff686e3aaf70bf"/>
 				<Co K="Q" U="20b0219a-03aa-416b-02ff686e3aaf70bf"/>
-				<IoData Cr="20b0219a-03a8-413a-ffff5f78e2b191bb" Pr="20b0219a-0399-40de-ffff5f78e2b191bb" St="4"/>
+				<IoData Cr="20b0219a-03a8-413a-ffff5f78e2b191bb" Pr="20b0219a-0399-40e2-ffff5f78e2b191bb" St="4"/>
 				<Display Unit="&lt;v&gt;km/h" StateOnly="true"/>
 			</C>
 			<C Type="SysVar" IName="SYS4" V="175" U="20b0219a-03aa-4171-ffff5f78e2b191bb" Title="Napsugárzás" Cl="0,0,0" Nio="3" EU="1" WF="6307840" SubType="3" source="20b0219a-03e1-433f-ffff5f78e2b191bb" MinVal="-1000" MaxVal="1000" SourceValHigh="10" DestValHigh="10">
@@ -501,18 +519,18 @@
 				<IoData Cr="20b0219a-03a8-413a-ffff5f78e2b191bb" Pr="20b0219a-0399-40de-ffff5f78e2b191bb" St="4"/>
 				<Display Unit="&lt;v&gt;Wh/m²" StateOnly="true"/>
 			</C>
-			<C Type="SysVar" IName="SYS7" V="175" U="20b0219a-03ab-4181-ffff5f78e2b191bb" Title="Internet kapcsolat" Cl="0,0,0" Nio="3" EU="1" WF="6307840" SubType="6" source="20b0219a-03ab-4181-ffff5f78e2b191bb" MinVal="-1000" MaxVal="1000" SourceValHigh="10" DestValHigh="10" SpStates="20b0219a-03ab-417d-ffff686e3aaf70bf" OM="false">
+			<C Type="SysVar" IName="SYS7" V="175" U="20b0219a-03ab-4181-ffff5f78e2b191bb" Title="Internet kapcsolat" Cl="238,238,238" Nio="3" EU="1" WF="6307856" SubType="6" source="20b0219a-03ab-4181-ffff5f78e2b191bb" MinVal="-1000" MaxVal="1000" SourceValHigh="10" DestValHigh="10" SpStates="20b0219a-03ab-417d-ffff686e3aaf70bf" OM="false">
 				<Co K="AI" U="20b0219a-03ab-417e-00ff686e3aaf70bf"/>
 				<Co K="AQ" U="20b0219a-03ab-417f-01ff686e3aaf70bf"/>
 				<Co K="Q" U="20b0219a-03ab-4180-02ff686e3aaf70bf"/>
 				<IoData Cr="20b0219a-03a4-4116-ffff5f78e2b191bb" Pr="20b0219a-0399-40e2-ffff5f78e2b191bb"/>
 				<Display StateOnly="true"/>
 			</C>
-			<C Type="SysVar" IName="SYS8" V="175" U="20b0219a-03ac-4186-ffff5f78e2b191bb" Title="Eső" Cl="0,0,0" Nio="3" EU="1" WF="6307840" SubType="7" source="20b0219a-03e1-433f-ffff5f78e2b191bb" MinVal="-1000" MaxVal="1000" SourceValHigh="10" DestValHigh="10">
+			<C Type="SysVar" IName="SYS8" V="175" U="20b0219a-03ac-4186-ffff5f78e2b191bb" Title="Eső" Cl="238,238,238" Nio="3" EU="1" WF="6307856" SubType="7" source="20b0219a-03e1-433f-ffff5f78e2b191bb" MinVal="-1000" MaxVal="1000" SourceValHigh="10" DestValHigh="10">
 				<Co K="AI" U="20b0219a-03ac-4183-00ff686e3aaf70bf"/>
 				<Co K="AQ" U="20b0219a-03ac-4184-01ff686e3aaf70bf"/>
 				<Co K="Q" U="20b0219a-03ac-4185-02ff686e3aaf70bf"/>
-				<IoData Cr="20b0219a-03a8-413a-ffff5f78e2b191bb" Pr="20b0219a-0399-40de-ffff5f78e2b191bb"/>
+				<IoData Cr="20b0219a-03a8-413a-ffff5f78e2b191bb" Pr="20b0219a-0399-40e2-ffff5f78e2b191bb"/>
 				<Display StateOnly="true"/>
 			</C>
 			<C Type="SysVar" IName="SYS9" V="175" U="20b0219a-03ac-418b-ffff5f78e2b191bb" Title="Várható szálló por" Cl="0,0,0" Nio="3" EU="1" WF="6307840" SubType="8" source="20b0219a-03e1-433f-ffff5f78e2b191bb" MinVal="-1000" MaxVal="1000" SourceValHigh="10" DestValHigh="10" Fch="24">
@@ -564,13 +582,13 @@
 		<C Type="LoxLIVE" TId="LoxLIVE_2" V="175" U="20b0219a-03ad-41a1-ffff5f78e2b191bb" Title="Asztal 4" WF="16400" Miniserver="2" CycleUserProt="-1" SwitchBoardRow="1" SwitchBoardPos="1" ExtAddr="connect.loxonecloud.com" IntAddr="" IntAddr6="" ExP="80" ExP2="443" Pause="10" RxTimeout="1000" BaseID="-1" Serial="504F94A09499" Installation="" SwitchBoard="B01" RefAS="00000000-0000-0000-0000000000000000" HoN="MS9499">
 			<IoData Pr="20b0219a-0399-40de-ffff5f78e2b191bb"/>
 			<C Type="InputCaption" V="175" U="20b0219a-03ae-41a9-ffff5f78e2b191bb" Title="Digitális bemenetek" WF="16384">
-				<C Type="DigitalIn" IName="I1" V="175" U="20b0219a-03de-42f1-ffff5f78e2b191bb" Title="Ágy Nyomógomb Bal" Cl="238,238,238" Nio="2" WF="16400" ValOT="1" MinTime="10">
+				<C Type="DigitalIn" IName="I1" V="175" U="20b0219a-03de-42f1-ffff5f78e2b191bb" Title="Ágy Nyomógomb Bal" Cl="238,238,238" Nio="2" WF="16384" ValOT="1" MinTime="10">
 					<Co K="Q" U="20b0219a-03de-42ef-00ff686e3aaf70bf"/>
 					<Co K="Qe" U="20b0219a-03de-42f0-01ff686e3aaf70bf"/>
 					<IoData Cr="20b0219a-039b-40ea-ffff5f78e2b191bb" Pr="20b05ba6-0301-b2b3-ffff5f78e2b191bb" St="2"/>
 					<Display Unit="&lt;v&gt;" StateOnly="true"/>
 				</C>
-				<C Type="DigitalIn" IName="I2" V="175" U="20b0219a-03de-42f5-ffff5f78e2b191bb" Title="Ágy Nyomógomb Jobb" Cl="238,238,238" Nio="2" WF="16400" ValOT="1" MinTime="10">
+				<C Type="DigitalIn" IName="I2" V="175" U="20b0219a-03de-42f5-ffff5f78e2b191bb" Title="Ágy Nyomógomb Jobb" Cl="238,238,238" Nio="2" WF="16384" ValOT="1" MinTime="10">
 					<Co K="Q" U="20b0219a-03de-42f3-00ff686e3aaf70bf"/>
 					<Co K="Qe" U="20b0219a-03de-42f4-01ff686e3aaf70bf"/>
 					<IoData Cr="20b0219a-039b-40ea-ffff5f78e2b191bb" Pr="20b05ba6-0301-b2b3-ffff5f78e2b191bb" St="2"/>
@@ -660,20 +678,22 @@
 					<IoData Cr="20b0219a-039c-40ee-ffff5f78e2b191bb" Pr="20b05b92-0048-accb-ffff5f78e2b191bb" St="2"/>
 					<Display Unit="&lt;v.1&gt;" StateOnly="true"/>
 				</C>
-				<C Type="Actor" IName="Q5" V="175" U="20b0219a-03df-432c-ffff5f78e2b191bb" Title="Ablak Redőny" Nio="1" WF="16384">
-					<Co K="I" U="20b0219a-03df-432b-00ff686e3aaf70bf"/>
-					<IoData Cr="20b0219a-039c-40ee-ffff5f78e2b191bb" Pr="20b05ba6-0301-b2b3-ffff5f78e2b191bb" St="2"/>
-					<Display Unit="&lt;v.1&gt;" StateOnly="true"/>
-				</C>
-				<C Type="Actor" IName="Q6" V="175" U="20b0219a-03df-432f-ffff5f78e2b191bb" Title="Ablak Redőny" Nio="1" WF="16384">
-					<Co K="I" U="20b0219a-03df-432e-00ff686e3aaf70bf"/>
-					<IoData Cr="20b0219a-039c-40ee-ffff5f78e2b191bb" Pr="20b05ba6-0301-b2b3-ffff5f78e2b191bb" St="2"/>
-					<Display Unit="&lt;v.1&gt;" StateOnly="true"/>
-				</C>
-				<C Type="Actor" IName="Q7" V="175" U="20b0219a-03df-4332-ffff5f78e2b191bb" Title="Csillár" Cl="238,238,238" Nio="1" WF="16400">
-					<Co K="I" Nc="1" U="20b0219a-03df-4331-00ff686e3aaf70bf">
-						<In Input="20b19645-00ba-3e88-01ff02f6e238954f"/>
+				<C Type="Actor" IName="Q5" V="175" U="20b0219a-03df-432c-ffff5f78e2b191bb" Title="Ablak Redőny" Cl="238,238,238" Nio="1" WF="16400">
+					<Co K="I" Nc="1" U="20b0219a-03df-432b-00ff686e3aaf70bf">
+						<In Input="20b1b772-0275-91e7-01ffd140a1dfb18d"/>
 					</Co>
+					<IoData Cr="20b0219a-039c-40ee-ffff5f78e2b191bb" Pr="20b05ba6-0301-b2b3-ffff5f78e2b191bb" St="2"/>
+					<Display Unit="&lt;v.1&gt;" StateOnly="true"/>
+				</C>
+				<C Type="Actor" IName="Q6" V="175" U="20b0219a-03df-432f-ffff5f78e2b191bb" Title="Ablak Redőny" Cl="238,238,238" Nio="1" WF="16400">
+					<Co K="I" Nc="1" U="20b0219a-03df-432e-00ff686e3aaf70bf">
+						<In Input="20b1b774-0259-9814-01ff4d6438a12317"/>
+					</Co>
+					<IoData Cr="20b0219a-039c-40ee-ffff5f78e2b191bb" Pr="20b05ba6-0301-b2b3-ffff5f78e2b191bb" St="2"/>
+					<Display Unit="&lt;v.1&gt;" StateOnly="true"/>
+				</C>
+				<C Type="Actor" IName="Q7" V="175" U="20b0219a-03df-4332-ffff5f78e2b191bb" Title="Csillár" Cl="238,238,238" Nio="1" WF="16384">
+					<Co K="I" U="20b0219a-03df-4331-00ff686e3aaf70bf"/>
 					<IoData Cr="20b0219a-039b-40ea-ffff5f78e2b191bb" Pr="20b05ba6-0301-b2b3-ffff5f78e2b191bb" St="2"/>
 					<Display Unit="&lt;v.1&gt;" StateOnly="true"/>
 				</C>
@@ -1508,6 +1528,50 @@
 							<Display Unit="&lt;v.1&gt;" StateOnly="true"/>
 						</C>
 					</C>
+					<C Type="TreeDevice" TId="Nano2RelayTree" V="175" U="20b1b718-017c-66fa-ffff5f78e2b191bb" Title="Nano 2 Relay Tree" WF="16384" Serial="00000000" Installation="" SubType="32793" TreeType="32793" PG="" UseCase="1" CFG="1401FF00D0020000640000000000050000000000">
+						<IoData Pr="20b05ba6-0301-b2b3-ffff5f78e2b191bb"/>
+						<C Type="Online" IName="S0" V="175" U="20b1b718-02fe-66fd-ffff5f78e2b191bb" Title="Online Nano 2 Relay Tree" Cl="0,0,0" Nio="1" WF="20480" ValOT="1" MinTime="10" Idx="-1">
+							<Co K="Q" U="20b1b718-02fe-66fc-00fffa9182014233"/>
+							<IoData Cr="20b0219a-03a4-4116-ffff5f78e2b191bb" Pr="20b05ba6-0301-b2b3-ffff5f78e2b191bb" St="2"/>
+							<Display Unit="&lt;v&gt;" StateOnly="true" IxText="8"/>
+						</C>
+						<C Type="TreeSensor" IName="I1" V="175" U="20b1b718-02fe-6701-ffff5f78e2b191bb" Title="Áramfelvétel" Cl="0,0,0" Nio="2" WF="20480" ValOT="1" MinTime="10" EnoceanSubType="157" Idx="1">
+							<Co K="Q" U="20b1b718-02fe-66ff-00fffa9182014233"/>
+							<Co K="Qe" U="20b1b718-02fe-6700-01fffa9182014233"/>
+							<IoData Cr="20b0219a-03a4-4116-ffff5f78e2b191bb" Pr="20b05ba6-0301-b2b3-ffff5f78e2b191bb" St="2"/>
+							<Display Unit="&lt;v&gt;" StateOnly="true"/>
+						</C>
+						<C Type="SysTemp" IName="ST" V="175" U="20b1b718-02fe-6705-ffff5f78e2b191bb" Title="Rendszerhőmérséklet Nano 2 Relay Tree" Nio="2" WF="20480" ValOT="1" Analog="true" SourceValHigh="100" DestValHigh="100" MinVal="-40" MaxVal="125" MinChange="0.25" MinTime="1000" Idx="-1">
+							<Co K="AQ" U="20b1b718-02fe-6703-00fffa9182014233"/>
+							<Co K="Q" U="20b1b718-02fe-6704-01fffa9182014233"/>
+							<IoData Cr="20b0219a-03a4-4116-ffff5f78e2b191bb" Pr="20b05ba6-0301-b2b3-ffff5f78e2b191bb"/>
+							<Display Type="2" Unit="&lt;v.1&gt;°" StateOnly="true"/>
+						</C>
+						<C Type="OvertempShutdown" IName="TSD" V="175" U="20b1b718-02fe-6708-ffff5f78e2b191bb" Title="hőmérséklet lekapcsolás" Cl="0,0,0" Nio="1" WF="20480" ValOT="1" MinTime="10" Idx="-1">
+							<Co K="Q" U="20b1b718-02fe-6707-00fffa9182014233"/>
+							<IoData Cr="20b0219a-03a4-4116-ffff5f78e2b191bb" Pr="20b05ba6-0301-b2b3-ffff5f78e2b191bb" St="2"/>
+							<Display Unit="&lt;v&gt;" StateOnly="true"/>
+						</C>
+						<C Type="TreeAsensor" IName="AI1" V="175" U="20b1b718-02fe-670c-ffff5f78e2b191bb" Title="Mozgási idő" Cl="0,0,0" Nio="2" WF="20480" ValOT="1" Analog="true" EnoceanSubType="57" SourceValHigh="10" DestValHigh="10" MaxVal="10" MinChange="0.25" MinTime="1000" Idx="1">
+							<Co K="AQ" U="20b1b718-02fe-670a-00fffa9182014233"/>
+							<Co K="Q" U="20b1b718-02fe-670b-01fffa9182014233"/>
+							<IoData Cr="20b0219a-0399-40e6-ffff5f78e2b191bb" Pr="20b05ba6-0301-b2b3-ffff5f78e2b191bb" St="4"/>
+							<Display Type="2" Unit="&lt;v.1&gt;" StateOnly="true"/>
+						</C>
+						<C Type="TreeActor" IName="Q1" V="175" U="20b1b718-02fe-670f-ffff5f78e2b191bb" Title="Nyitva" Cl="0,0,0" Nio="1" WF="20480" SubType="8" Idx="1">
+							<Co K="I" U="20b1b718-02fe-670e-00fffa9182014233"/>
+							<IoData Cr="20b0219a-0399-40e6-ffff5f78e2b191bb" Pr="20b05ba6-0301-b2b3-ffff5f78e2b191bb" St="2"/>
+							<Display Unit="&lt;v.1&gt;" StateOnly="true"/>
+						</C>
+						<C Type="TreeActor" IName="Q2" V="175" U="20b1b718-02fe-6712-ffff5f78e2b191bb" Title="Le" Cl="0,0,0" Nio="1" WF="20480" SubType="9" Idx="2">
+							<Co K="I" U="20b1b718-02fe-6711-00fffa9182014233"/>
+							<IoData Cr="20b0219a-0399-40e6-ffff5f78e2b191bb" Pr="20b05ba6-0301-b2b3-ffff5f78e2b191bb" St="2"/>
+							<Display Unit="&lt;v.1&gt;" StateOnly="true"/>
+						</C>
+						<C Type="ApiActor" V="175" U="20b1b718-02fe-6715-ffff5f78e2b191bb" Title="API csatlakozó" Cl="238,238,238" Nio="1" WF="142622720" Tp="168" AiT="348">
+							<Co K="I" U="20b1b718-02fe-6714-00fffa9182014233"/>
+						</C>
+					</C>
 				</C>
 			</C>
 			<C Type="LoxCaption" V="175" U="20b0219a-03e0-433b-ffff5f78e2b191bb" Title="Link" Cl="0,0,0" WF="16384" CaptionType="24" SubType="24">
@@ -1777,7 +1841,7 @@
 		<C Type="Program" V="175" U="20b0219b-0017-4362-ffff5f78e2b191bb" Title="Asztal 4" Ref="20b0219a-03ad-41a1-ffff5f78e2b191bb" WF="16384">
 			<C Type="Page" V="175" U="20b06a67-00a5-9290-ffff5f78e2b191bb" Title="Előszoba" LtE="548432497" WF="16384">
 				<IoData Cr="20b0219a-0399-40e6-ffff5f78e2b191bb" Pr="20b05a91-0124-a9d7-ffff5f78e2b191bb"/>
-				<C Type="InputRef" V="175" U="20b1643f-00ee-ec41-ffff5f78e2b191bb" Title="Jelenlét" Px="2688" Py="4032" Px2="4800" Py2="4224" Cl="0,0,0" Nio="4" Ref="20b0600b-0289-ec8a-ffff5f78e2b191bb" WF="18432" LinkRefType="182">
+				<C Type="InputRef" V="175" U="20b1643f-00ee-ec41-ffff5f78e2b191bb" Title="Jelenlét" Px="2688" Py="4032" Px2="4800" Py2="4224" Cl="0,0,0" Nio="4" Ref="20b0600b-0289-ec8a-ffff5f78e2b191bb" WF="2048" LinkRefType="182">
 					<Co K="AI" Nc="1" U="20b1643f-00ee-ec3d-00ff7aba30218330">
 						<In Input="20b0600b-0289-ec88-00ffcae129dc92b4"/>
 					</Co>
@@ -1787,7 +1851,7 @@
 					<Co K="AQ" U="20b1643f-00ee-ec3f-02ff7aba30218330"/>
 					<Co K="Q" U="20b1643f-00ee-ec40-03ff7aba30218330"/>
 				</C>
-				<C Type="InputRef" V="175" U="20b16504-01ba-2159-ffff5f78e2b191bb" Title="Fényerő" Px="2304" Py="1824" Px2="4416" Py2="2016" Cl="0,0,0" Nio="4" Ref="20b0600b-0289-ec9a-ffff5f78e2b191bb" WF="149504" Analog="true" LinkRefType="183">
+				<C Type="InputRef" V="175" U="20b16504-01ba-2159-ffff5f78e2b191bb" Title="Fényerő" Px="2304" Py="1824" Px2="4416" Py2="2016" Cl="0,0,0" Nio="4" Ref="20b0600b-0289-ec9a-ffff5f78e2b191bb" WF="133120" Analog="true" LinkRefType="183">
 					<Co K="AI" Nc="1" U="20b16504-01ba-2155-00ff0c217863c07c">
 						<In Input="20b0600b-0289-ec98-00ffcae129dc92b4"/>
 					</Co>
@@ -1797,7 +1861,7 @@
 					<Co K="AQ" U="20b16504-01ba-2157-02ff0c217863c07c"/>
 					<Co K="Q" U="20b16504-01ba-2158-03ff0c217863c07c"/>
 				</C>
-				<C Type="InputRef" V="175" U="20b177e9-02ae-550f-ffff5f78e2b191bb" Title="T5" Px="2880" Py="1056" Px2="4992" Py2="1248" Cl="0,0,0" Nio="4" Ref="20b06012-00f7-f34d-ffff5f78e2b191bb" WF="149504" Analog="true" LinkRefType="183">
+				<C Type="InputRef" V="175" U="20b177e9-02ae-550f-ffff5f78e2b191bb" Title="T5" Px="2880" Py="1056" Px2="4992" Py2="1248" Cl="0,0,0" Nio="4" Ref="20b06012-00f7-f34d-ffff5f78e2b191bb" WF="133120" Analog="true" LinkRefType="183">
 					<Co K="AI" Nc="1" U="20b177e9-02ae-550b-00ff615ba97a88c9">
 						<In Input="20b06012-00f7-f34b-00ffe1589330dcff"/>
 					</Co>
@@ -1807,7 +1871,7 @@
 					<Co K="AQ" U="20b177e9-02ae-550d-02ff615ba97a88c9"/>
 					<Co K="Q" U="20b177e9-02ae-550e-03ff615ba97a88c9"/>
 				</C>
-				<C Type="InputRef" V="175" U="20b1920d-03c1-7619-ffff5f78e2b191bb" Title="Jelenlét érzékelő Tree" Cl="238,238,238" Nio="4" Ref="20b0600b-0289-ec8a-ffff5f78e2b191bb" WF="22528" LinkRefType="182">
+				<C Type="InputRef" V="175" U="20b1920d-03c1-7619-ffff5f78e2b191bb" Title="Jelenlét érzékelő Tree" Cl="238,238,238" Nio="4" Ref="20b0600b-0289-ec8a-ffff5f78e2b191bb" WF="6144" LinkRefType="182">
 					<Co K="AI" Nc="1" U="20b1920d-03c1-7615-00ff2e6422b3d07a">
 						<In Input="20b0600b-0289-ec88-00ffcae129dc92b4"/>
 					</Co>
@@ -1817,7 +1881,7 @@
 					<Co K="AQ" U="20b1920d-03c1-7617-02ff2e6422b3d07a"/>
 					<Co K="Q" U="20b1920d-03c1-7618-03ff2e6422b3d07a"/>
 				</C>
-				<C Type="InputRef" V="175" U="20b1920d-03c1-7610-ffff5f78e2b191bb" Title="Jelenlét érzékelő Tree" Cl="238,238,238" Nio="4" Ref="20b0600b-0289-ec86-ffff5f78e2b191bb" WF="22528" LinkRefType="182">
+				<C Type="InputRef" V="175" U="20b1920d-03c1-7610-ffff5f78e2b191bb" Title="Jelenlét érzékelő Tree" Cl="238,238,238" Nio="4" Ref="20b0600b-0289-ec86-ffff5f78e2b191bb" WF="6144" LinkRefType="182">
 					<Co K="AI" Nc="1" U="20b1920d-03c1-760c-00ff2e6422b3d07a">
 						<In Input="20b0600b-0289-ec84-00ffcae129dc92b4"/>
 					</Co>
@@ -1827,7 +1891,7 @@
 					<Co K="AQ" U="20b1920d-03c1-760e-02ff2e6422b3d07a"/>
 					<Co K="Q" U="20b1920d-03c1-760f-03ff2e6422b3d07a"/>
 				</C>
-				<C Type="LightController2" V="175" U="20b162d9-008b-d79c-ffff5f78e2b191bb" Title="Világítás" Px="5952" Py="576" Px2="8640" Py2="2232" Cl="255,230,71" Nio="71" LtE="548503202" WF="16384" NameAI0="LED szalag" CapAI0="31" PresM0="65535" uuidSeqencing="20b01549-02bc-3ee1-ffff3ce43fa9aec5,20b01549-02bc-3ee3-ffff3ce43fa9aec5,20b01549-02bc-3ee5-ffff3ce43fa9aec5,20b01549-02bc-3ee7-ffff3ce43fa9aec5,20b01549-02bc-3ee9-ffff3ce43fa9aec5,20b01549-02bc-3eeb-ffff3ce43fa9aec5,20b01549-02bc-3eed-ffff3ce43fa9aec5,20b01549-02bc-3eef-ffff3ce43fa9aec5,20b01549-02bc-3ef1-ffff3ce43fa9aec5,20b01549-02bc-3ef3-ffff3ce43fa9aec5,20b01549-02bc-3ef5-ffff3ce43fa9aec5,20b01549-02bc-3ef7-ffff3ce43fa9aec5,20b01549-02bc-3ef9-ffff3ce43fa9aec5,20b01549-02bc-3efb-ffff3ce43fa9aec5,20b01549-02bc-3efd-ffff3ce43fa9aec5,20b01549-02bc-3eff-ffff3ce43fa9aec5,20b01549-02bc-3f01-ffff3ce43fa9aec5,20b01549-02bc-3f03-ffff3ce43fa9aec5,20b01549-02bc-3f05-ffff3ce43fa9aec5,20b01549-02bc-3f07-ffff3ce43fa9aec5" uuidSeqenceIx="20b01549-02bc-3ee2-ffff3ce43fa9aec5,20b01549-02bc-3ee4-ffff3ce43fa9aec5,20b01549-02bc-3ee6-ffff3ce43fa9aec5,20b01549-02bc-3ee8-ffff3ce43fa9aec5,20b01549-02bc-3eea-ffff3ce43fa9aec5,20b01549-02bc-3eec-ffff3ce43fa9aec5,20b01549-02bc-3eee-ffff3ce43fa9aec5,20b01549-02bc-3ef0-ffff3ce43fa9aec5,20b01549-02bc-3ef2-ffff3ce43fa9aec5,20b01549-02bc-3ef4-ffff3ce43fa9aec5,20b01549-02bc-3ef6-ffff3ce43fa9aec5,20b01549-02bc-3ef8-ffff3ce43fa9aec5,20b01549-02bc-3efa-ffff3ce43fa9aec5,20b01549-02bc-3efc-ffff3ce43fa9aec5,20b01549-02bc-3efe-ffff3ce43fa9aec5,20b01549-02bc-3f00-ffff3ce43fa9aec5,20b01549-02bc-3f02-ffff3ce43fa9aec5,20b01549-02bc-3f04-ffff3ce43fa9aec5,20b01549-02bc-3f06-ffff3ce43fa9aec5,20b01549-02bc-3f08-ffff3ce43fa9aec5" SpStates="20b162d9-008b-d720-ffff2e172e648160,20b162d9-008b-d721-ffff2e172e648160,20b162d9-008b-d722-ffff2e172e648160,20b162d9-008b-d723-ffff2e172e648160,20b162d9-008b-d724-ffff2e172e648160,20b162d9-008b-d725-ffff2e172e648160,20b162d9-008b-d726-ffff2e172e648160,20b162d9-008b-d727-ffff2e172e648160,20b162d9-008b-d728-ffff2e172e648160,20b162d9-008b-d729-ffff2e172e648160,20b162d9-008b-d72a-ffff2e172e648160,20b162d9-008b-d72b-ffff2e172e648160,20b162d9-008b-d72c-ffff2e172e648160" COName="1">
+				<C Type="LightController2" V="175" U="20b162d9-008b-d79c-ffff5f78e2b191bb" Title="Világítás" Px="5952" Py="576" Px2="8640" Py2="2232" Cl="255,230,71" Nio="71" LtE="548503202" NameAI0="LED szalag" CapAI0="31" PresM0="65535" uuidSeqencing="20b01549-02bc-3ee1-ffff3ce43fa9aec5,20b01549-02bc-3ee3-ffff3ce43fa9aec5,20b01549-02bc-3ee5-ffff3ce43fa9aec5,20b01549-02bc-3ee7-ffff3ce43fa9aec5,20b01549-02bc-3ee9-ffff3ce43fa9aec5,20b01549-02bc-3eeb-ffff3ce43fa9aec5,20b01549-02bc-3eed-ffff3ce43fa9aec5,20b01549-02bc-3eef-ffff3ce43fa9aec5,20b01549-02bc-3ef1-ffff3ce43fa9aec5,20b01549-02bc-3ef3-ffff3ce43fa9aec5,20b01549-02bc-3ef5-ffff3ce43fa9aec5,20b01549-02bc-3ef7-ffff3ce43fa9aec5,20b01549-02bc-3ef9-ffff3ce43fa9aec5,20b01549-02bc-3efb-ffff3ce43fa9aec5,20b01549-02bc-3efd-ffff3ce43fa9aec5,20b01549-02bc-3eff-ffff3ce43fa9aec5,20b01549-02bc-3f01-ffff3ce43fa9aec5,20b01549-02bc-3f03-ffff3ce43fa9aec5,20b01549-02bc-3f05-ffff3ce43fa9aec5,20b01549-02bc-3f07-ffff3ce43fa9aec5" uuidSeqenceIx="20b01549-02bc-3ee2-ffff3ce43fa9aec5,20b01549-02bc-3ee4-ffff3ce43fa9aec5,20b01549-02bc-3ee6-ffff3ce43fa9aec5,20b01549-02bc-3ee8-ffff3ce43fa9aec5,20b01549-02bc-3eea-ffff3ce43fa9aec5,20b01549-02bc-3eec-ffff3ce43fa9aec5,20b01549-02bc-3eee-ffff3ce43fa9aec5,20b01549-02bc-3ef0-ffff3ce43fa9aec5,20b01549-02bc-3ef2-ffff3ce43fa9aec5,20b01549-02bc-3ef4-ffff3ce43fa9aec5,20b01549-02bc-3ef6-ffff3ce43fa9aec5,20b01549-02bc-3ef8-ffff3ce43fa9aec5,20b01549-02bc-3efa-ffff3ce43fa9aec5,20b01549-02bc-3efc-ffff3ce43fa9aec5,20b01549-02bc-3efe-ffff3ce43fa9aec5,20b01549-02bc-3f00-ffff3ce43fa9aec5,20b01549-02bc-3f02-ffff3ce43fa9aec5,20b01549-02bc-3f04-ffff3ce43fa9aec5,20b01549-02bc-3f06-ffff3ce43fa9aec5,20b01549-02bc-3f08-ffff3ce43fa9aec5" SpStates="20b162d9-008b-d720-ffff2e172e648160,20b162d9-008b-d721-ffff2e172e648160,20b162d9-008b-d722-ffff2e172e648160,20b162d9-008b-d723-ffff2e172e648160,20b162d9-008b-d724-ffff2e172e648160,20b162d9-008b-d725-ffff2e172e648160,20b162d9-008b-d726-ffff2e172e648160,20b162d9-008b-d727-ffff2e172e648160,20b162d9-008b-d728-ffff2e172e648160,20b162d9-008b-d729-ffff2e172e648160,20b162d9-008b-d72a-ffff2e172e648160,20b162d9-008b-d72b-ffff2e172e648160,20b162d9-008b-d72c-ffff2e172e648160" COName="1">
 					<Co K="I1" U="20b162d9-008b-d755-00ff2e172e648160"/>
 					<Co K="I2" U="20b162d9-008b-d756-01ff2e172e648160"/>
 					<Co K="I3" U="20b162d9-008b-d757-02ff2e172e648160"/>
@@ -1925,14 +1989,14 @@
 					<HCL T="4" M="0" TMIN="2700" TMAX="6500" FROM="28459" TO="71915"/>
 					<COHist TRK_NE="20" TRK_MAX="100"/>
 				</C>
-				<C Type="PresenceDetector" V="175" U="20b19187-01b8-6d70-ffff5f78e2b191bb" Title="Jelenlét" Px="5952" Py="3744" Px2="8640" Py2="5208" Cl="255,92,221" Nio="19" LtE="548508367" WF="16384" SpStates="20b19187-01b8-6d58-ffffbeb45072de10,20b19187-01b8-6d59-ffffbeb45072de10,20b19187-01b8-6d5a-ffffbeb45072de10,20b19187-01b8-6d5b-ffffbeb45072de10,20b19187-01b8-6d5c-ffffbeb45072de10" DEVS="20b0600b-0176-ec7f-ffff5f78e2b191bb" TRK_NE="50" TRK_MAX="50">
+				<C Type="PresenceDetector" V="175" U="20b19187-01b8-6d70-ffff5f78e2b191bb" Title="Jelenlét" Px="5952" Py="3744" Px2="8640" Py2="5208" Cl="255,92,221" Nio="19" LtE="548508367" SpStates="20b19187-01b8-6d58-ffffbeb45072de10,20b19187-01b8-6d59-ffffbeb45072de10,20b19187-01b8-6d5a-ffffbeb45072de10,20b19187-01b8-6d5b-ffffbeb45072de10,20b19187-01b8-6d5c-ffffbeb45072de10" DEVS="20b0600b-0176-ec7f-ffff5f78e2b191bb" TRK_NE="50" TRK_MAX="50">
 					<Co K="InputActivate" U="20b19187-01b8-6d5d-00ffbeb45072de10"/>
 					<Co K="InputExtend" U="20b19187-01b8-6d5e-01ffbeb45072de10"/>
 					<Co K="InputTrigger" U="20b19187-01b8-6d5f-02ffbeb45072de10"/>
 					<Co K="InputReset" U="20b19187-01b8-6d60-03ffbeb45072de10"/>
 					<Co K="DeviceActivate" Nc="2" U="20b19187-01b8-6d61-04ffbeb45072de10">
-						<In Input="20b1920d-03c1-7617-02ff2e6422b3d07a" FLG="1"/>
 						<In Input="20b1920d-03c1-760e-02ff2e6422b3d07a" FLG="1"/>
+						<In Input="20b1920d-03c1-7617-02ff2e6422b3d07a" FLG="1"/>
 					</Co>
 					<Co K="DeviceExtend" U="20b19187-01b8-6d62-05ffbeb45072de10"/>
 					<Co K="DeviceTrigger" U="20b19187-01b8-6d63-06ffbeb45072de10"/>
@@ -1950,19 +2014,19 @@
 					<Co K="OutputAPI" U="20b19187-01b8-6d6f-12ffbeb45072de10"/>
 					<IoData Visu="true" Cr="20b0219a-03a1-410a-ffff5f78e2b191bb" Pr="20b05a91-0124-a9d7-ffff5f78e2b191bb"/>
 				</C>
-				<C Type="OutputRef" V="175" U="20b1920d-03c1-7620-ffff5f78e2b191bb" Title="Késleltetési idő jelenlétnél" Cl="238,238,238" Nio="2" Ref="20b0600b-0289-ec9d-ffff5f78e2b191bb" WF="20480" Analog="true" LinkRefType="185">
+				<C Type="OutputRef" V="175" U="20b1920d-03c1-7620-ffff5f78e2b191bb" Title="Késleltetési idő jelenlétnél" Cl="238,238,238" Nio="2" Ref="20b0600b-0289-ec9d-ffff5f78e2b191bb" WF="4096" Analog="true" LinkRefType="185">
 					<Co K="AI" Nc="1" U="20b1920d-03c1-761e-00ff2e6422b3d07a">
 						<In Input="20b19187-01b8-6d6d-10ffbeb45072de10" FLG="1"/>
 					</Co>
 					<Co K="AQ" U="20b1920d-03c1-761f-01ff2e6422b3d07a"/>
 				</C>
-				<C Type="OutputRef" V="175" U="20b1920d-03c1-7626-ffff5f78e2b191bb" Title="Idő" Cl="238,238,238" Nio="2" Ref="20b0600b-0289-eca0-ffff5f78e2b191bb" WF="20480" Analog="true" LinkRefType="185">
+				<C Type="OutputRef" V="175" U="20b1920d-03c1-7626-ffff5f78e2b191bb" Title="Idő" Cl="238,238,238" Nio="2" Ref="20b0600b-0289-eca0-ffff5f78e2b191bb" WF="4096" Analog="true" LinkRefType="185">
 					<Co K="AI" Nc="1" U="20b1920d-03c1-7624-00ff2e6422b3d07a">
 						<In Input="20b19187-01b8-6d6e-11ffbeb45072de10" FLG="1"/>
 					</Co>
 					<Co K="AQ" U="20b1920d-03c1-7625-01ff2e6422b3d07a"/>
 				</C>
-				<C Type="OutputRef" V="175" U="20b17867-0080-9853-ffff5f78e2b191bb" Title="RGBW 24V Dimmer Tree" Px="10656" Py="1056" Px2="12768" Py2="1248" Cl="0,0,0" Nio="2" Ref="20b0600e-02b6-efe8-ffff5f78e2b191bb" WF="147456" Analog="true" LinkRefType="185">
+				<C Type="OutputRef" V="175" U="20b17867-0080-9853-ffff5f78e2b191bb" Title="RGBW 24V Dimmer Tree" Px="10656" Py="1056" Px2="12768" Py2="1248" Cl="0,0,0" Nio="2" Ref="20b0600e-02b6-efe8-ffff5f78e2b191bb" WF="131072" Analog="true" LinkRefType="185">
 					<Co K="AI" Nc="1" U="20b17867-0080-9851-00ff771691491780">
 						<In Input="20b162d9-008b-d784-2fff2e172e648160"/>
 					</Co>
@@ -1977,7 +2041,7 @@
 			</C>
 			<C Type="Page" V="175" U="20b06ace-01fa-a46c-ffff5f78e2b191bb" Title="Háló" LtE="548432595" WF="16384">
 				<IoData Cr="20b0219a-0399-40e6-ffff5f78e2b191bb" Pr="20b05ba6-0301-b2b3-ffff5f78e2b191bb"/>
-				<C Type="InputRef" V="175" U="20b19645-0079-3dcc-ffff5f78e2b191bb" Title="Mozgásérzékelő Tree" Cl="238,238,238" Nio="4" Ref="20b0607e-0285-0be1-ffff5f78e2b191bb" WF="22528" LinkRefType="182">
+				<C Type="InputRef" V="175" U="20b19645-0079-3dcc-ffff5f78e2b191bb" Title="Mozgásérzékelő Tree" Cl="238,238,238" Nio="4" Ref="20b0607e-0285-0be1-ffff5f78e2b191bb" WF="6144" LinkRefType="182">
 					<Co K="AI" Nc="1" U="20b19645-0079-3dc8-00ff02f6e238954f">
 						<In Input="20b0607e-0285-0bdf-00ffd676688fd6c2"/>
 					</Co>
@@ -1987,7 +2051,7 @@
 					<Co K="AQ" U="20b19645-0079-3dca-02ff02f6e238954f"/>
 					<Co K="Q" U="20b19645-0079-3dcb-03ff02f6e238954f"/>
 				</C>
-				<C Type="InputRef" V="175" U="20b19645-0080-3e59-ffff5f78e2b191bb" Title="Fényerő" Px="2880" Py="2016" Px2="4992" Py2="2208" Cl="0,0,0" Nio="4" Ref="20b0607e-0285-0be5-ffff5f78e2b191bb" WF="133120" Analog="true" LinkRefType="183">
+				<C Type="InputRef" V="175" U="20b19645-0080-3e59-ffff5f78e2b191bb" Title="Fényerő" Px="2880" Py="1632" Px2="4992" Py2="1824" Cl="0,0,0" Nio="4" Ref="20b0607e-0285-0be5-ffff5f78e2b191bb" WF="133120" Analog="true" LinkRefType="183">
 					<Co K="AI" Nc="1" U="20b19645-0080-3e55-00ff02f6e238954f">
 						<In Input="20b0607e-0285-0be3-00ffd676688fd6c2"/>
 					</Co>
@@ -1997,7 +2061,7 @@
 					<Co K="AQ" U="20b19645-0080-3e57-02ff02f6e238954f"/>
 					<Co K="Q" U="20b19645-0080-3e58-03ff02f6e238954f"/>
 				</C>
-				<C Type="InputRef" V="175" U="20b19645-0086-3e62-ffff5f78e2b191bb" Title="T5" Px="2304" Py="1632" Px2="4416" Py2="1824" Cl="0,0,0" Nio="4" Ref="20b060ce-0276-2b6c-ffff5f78e2b191bb" WF="133120" Analog="true" LinkRefType="183">
+				<C Type="InputRef" V="175" U="20b19645-0086-3e62-ffff5f78e2b191bb" Title="T5" Px="2880" Py="1056" Px2="4992" Py2="1248" Cl="0,0,0" Nio="4" Ref="20b060ce-0276-2b6c-ffff5f78e2b191bb" WF="133120" Analog="true" LinkRefType="183">
 					<Co K="AI" Nc="1" U="20b19645-0086-3e5e-00ff02f6e238954f">
 						<In Input="20b060ce-0276-2b6a-00ff5575fd1957d8"/>
 					</Co>
@@ -2007,27 +2071,7 @@
 					<Co K="AQ" U="20b19645-0086-3e60-02ff02f6e238954f"/>
 					<Co K="Q" U="20b19645-0086-3e61-03ff02f6e238954f"/>
 				</C>
-				<C Type="InputRef" V="175" U="20b19645-008b-3e6b-ffff5f78e2b191bb" Title="Ágy Nyomógomb Bal" Px="2304" Py="960" Px2="4416" Py2="1152" Cl="0,0,0" Nio="4" Ref="20b0219a-03de-42f1-ffff5f78e2b191bb" WF="2048" LinkRefType="55">
-					<Co K="AI" Nc="1" U="20b19645-008b-3e67-00ff02f6e238954f">
-						<In Input="20b0219a-03de-42ef-00ff686e3aaf70bf"/>
-					</Co>
-					<Co K="I" Nc="1" U="20b19645-008b-3e68-01ff02f6e238954f">
-						<In Input="20b0219a-03de-42f0-01ff686e3aaf70bf"/>
-					</Co>
-					<Co K="AQ" U="20b19645-008b-3e69-02ff02f6e238954f"/>
-					<Co K="Q" U="20b19645-008b-3e6a-03ff02f6e238954f"/>
-				</C>
-				<C Type="InputRef" V="175" U="20b19645-00a4-3e76-ffff5f78e2b191bb" Title="Ágy Nyomógomb Jobb" Px="2304" Py="1248" Px2="4416" Py2="1440" Cl="0,0,0" Nio="4" Ref="20b0219a-03de-42f5-ffff5f78e2b191bb" WF="2048" LinkRefType="55">
-					<Co K="AI" Nc="1" U="20b19645-00a4-3e72-00ff02f6e238954f">
-						<In Input="20b0219a-03de-42f3-00ff686e3aaf70bf"/>
-					</Co>
-					<Co K="I" Nc="1" U="20b19645-00a4-3e73-01ff02f6e238954f">
-						<In Input="20b0219a-03de-42f4-01ff686e3aaf70bf"/>
-					</Co>
-					<Co K="AQ" U="20b19645-00a4-3e74-02ff02f6e238954f"/>
-					<Co K="Q" U="20b19645-00a4-3e75-03ff02f6e238954f"/>
-				</C>
-				<C Type="InputRef" V="175" U="20b1ab79-00b2-6e71-ffff5f78e2b191bb" Title="Bal felső Touch Tree" Px="5088" Py="5376" Px2="7200" Py2="5568" Cl="0,0,0" Nio="4" Ref="20b060ce-0276-2b50-ffff5f78e2b191bb" WF="133120" LinkRefType="182">
+				<C Type="InputRef" V="175" U="20b1ab79-00b2-6e71-ffff5f78e2b191bb" Title="Bal felső Touch Tree" Px="2880" Py="4512" Px2="4992" Py2="4704" Cl="0,0,0" Nio="4" Ref="20b060ce-0276-2b50-ffff5f78e2b191bb" WF="133120" LinkRefType="182">
 					<Co K="AI" Nc="1" U="20b1ab79-00b2-6e6d-00ffcf5dac8698b7">
 						<In Input="20b060ce-0276-2b4e-00ff5575fd1957d8"/>
 					</Co>
@@ -2037,7 +2081,7 @@
 					<Co K="AQ" U="20b1ab79-00b2-6e6f-02ffcf5dac8698b7"/>
 					<Co K="Q" U="20b1ab79-00b2-6e70-03ffcf5dac8698b7"/>
 				</C>
-				<C Type="InputRef" V="175" U="20b1ab7c-019b-745b-ffff5f78e2b191bb" Title="Jobb felső Touch Tree" Px="5088" Py="5568" Px2="7200" Py2="5760" Cl="0,0,0" Nio="4" Ref="20b060ce-0276-2b54-ffff5f78e2b191bb" WF="133120" LinkRefType="182">
+				<C Type="InputRef" V="175" U="20b1ab7c-019b-745b-ffff5f78e2b191bb" Title="Jobb felső Touch Tree" Px="2880" Py="4704" Px2="4992" Py2="4896" Cl="0,0,0" Nio="4" Ref="20b060ce-0276-2b54-ffff5f78e2b191bb" WF="133120" LinkRefType="182">
 					<Co K="AI" Nc="1" U="20b1ab7c-019b-7457-00ff4d283dbdf45d">
 						<In Input="20b060ce-0276-2b52-00ff5575fd1957d8"/>
 					</Co>
@@ -2047,7 +2091,25 @@
 					<Co K="AQ" U="20b1ab7c-019b-7459-02ff4d283dbdf45d"/>
 					<Co K="Q" U="20b1ab7c-019b-745a-03ff4d283dbdf45d"/>
 				</C>
-				<C Type="PresenceDetector" V="175" U="20b19645-0078-3dc6-ffff5f78e2b191bb" Title="Jelenlét" Px="5952" Py="2784" Px2="8640" Py2="4056" Cl="255,92,221" Nio="19" SpStates="20b19645-0078-3dae-ffff02f6e238954f,20b19645-0078-3daf-ffff02f6e238954f,20b19645-0078-3db0-ffff02f6e238954f,20b19645-0078-3db1-ffff02f6e238954f,20b19645-0078-3db2-ffff02f6e238954f" DEVS="20b0607e-017c-0bda-ffff5f78e2b191bb" TRK_NE="50" TRK_MAX="50">
+				<C Type="InputRef" V="175" U="20b1bb89-01c5-2839-ffff5f78e2b191bb" Title="T5" Px="2880" Py="3456" Px2="4992" Py2="3648" Cl="0,0,0" Nio="4" Ref="20b060ce-0276-2b6c-ffff5f78e2b191bb" WF="133120" Analog="true" LinkRefType="183">
+					<Co K="AI" Nc="1" U="20b1bb89-01c5-2835-00ff3133086b4b82">
+						<In Input="20b060ce-0276-2b6a-00ff5575fd1957d8"/>
+					</Co>
+					<Co K="I" Nc="1" U="20b1bb89-01c5-2836-01ff3133086b4b82">
+						<In Input="20b060ce-0276-2b6b-01ff5575fd1957d8"/>
+					</Co>
+					<Co K="AQ" U="20b1bb89-01c5-2837-02ff3133086b4b82"/>
+					<Co K="Q" U="20b1bb89-01c5-2838-03ff3133086b4b82"/>
+				</C>
+				<C Type="InputRef" V="175" U="20b1bdc4-0101-093a-ffff5f78e2b191bb" Title="Helyiség elhagyása Háló" Px="2880" Py="3264" Px2="4992" Py2="3456" Cl="0,0,0" Nio="4" Ref="20b19645-00e6-3ec5-ffff5f78e2b191bb" WF="133120" LinkRefType="320">
+					<Co K="AI" Nc="1" U="20b1bdc4-0101-0936-00ffd3381e221f7a">
+						<In Input="20b19645-00e6-3ec3-01ffc074418957f0"/>
+					</Co>
+					<Co K="I" U="20b1bdc4-0101-0937-01ffd3381e221f7a"/>
+					<Co K="AQ" U="20b1bdc4-0101-0938-02ffd3381e221f7a"/>
+					<Co K="Q" U="20b1bdc4-0101-0939-03ffd3381e221f7a"/>
+				</C>
+				<C Type="PresenceDetector" V="175" U="20b19645-0078-3dc6-ffff5f78e2b191bb" Title="Jelenlét" Px="5952" Py="5184" Px2="8640" Py2="6456" Cl="255,92,221" Nio="19" SpStates="20b19645-0078-3dae-ffff02f6e238954f,20b19645-0078-3daf-ffff02f6e238954f,20b19645-0078-3db0-ffff02f6e238954f,20b19645-0078-3db1-ffff02f6e238954f,20b19645-0078-3db2-ffff02f6e238954f" DEVS="20b0607e-017c-0bda-ffff5f78e2b191bb" TRK_NE="50" TRK_MAX="50">
 					<Co K="InputActivate" U="20b19645-0078-3db3-00ff02f6e238954f"/>
 					<Co K="InputExtend" U="20b19645-0078-3db4-01ff02f6e238954f"/>
 					<Co K="InputTrigger" U="20b19645-0078-3db5-02ff02f6e238954f"/>
@@ -2161,7 +2223,7 @@
 					<HCL T="4" M="0" TMIN="2700" TMAX="6500" FROM="28459" TO="71915"/>
 					<COHist TRK_NE="20" TRK_MAX="100"/>
 				</C>
-				<C Type="Memory" V="175" U="20b19645-00e6-3ec5-ffff5f78e2b191bb" Title="Helyiség elhagyása Háló" Px="9600" Py="1824" Px2="11712" Py2="2016" Cl="238,238,238" Nio="3" WF="131072" AutP="1902" Tp="0">
+				<C Type="Memory" V="175" U="20b19645-00e6-3ec5-ffff5f78e2b191bb" Title="Helyiség elhagyása Háló" Px="9600" Py="1632" Px2="11712" Py2="1824" Cl="238,238,238" Nio="3" WF="131088" AutP="1902" Tp="0">
 					<Co K="Input" Nc="1" U="20b19645-00e6-3ec2-00ffc074418957f0">
 						<In Input="20b19645-0079-3e4e-44ff02f6e238954f"/>
 					</Co>
@@ -2170,7 +2232,7 @@
 					<IoData Cr="20b0219a-0399-40e6-ffff5f78e2b191bb" Pr="20b05ba6-0301-b2b3-ffff5f78e2b191bb"/>
 					<Display Unit="&lt;v.1&gt;" StateOnly="true"/>
 				</C>
-				<C Type="Memory" V="175" U="20b19645-00fe-3ecb-ffff5f78e2b191bb" Title="Jó éjszakát Háló" Px="9600" Py="2016" Px2="11712" Py2="2208" Cl="238,238,238" Nio="3" WF="131088" Tp="0">
+				<C Type="Memory" V="175" U="20b19645-00fe-3ecb-ffff5f78e2b191bb" Title="Jó éjszakát Háló" Px="9600" Py="1824" Px2="11712" Py2="2016" Cl="238,238,238" Nio="3" WF="131088" Tp="0">
 					<Co K="Input" Nc="1" U="20b19645-00fe-3ec8-00ffc074418957f0">
 						<In Input="20b19645-0079-3e4f-45ff02f6e238954f"/>
 					</Co>
@@ -2179,7 +2241,7 @@
 					<IoData Cr="20b0219a-0399-40e6-ffff5f78e2b191bb" Pr="20b05ba6-0301-b2b3-ffff5f78e2b191bb"/>
 					<Display Unit="&lt;v.1&gt;" StateOnly="true"/>
 				</C>
-				<C Type="And" V="175" U="20b1ab86-01e3-7a21-ffff5f78e2b191bb" Title="O101" Px="8160" Py="5088" Px2="9504" Py2="5784" Cl="141,255,112" Nio="3">
+				<C Type="And" V="175" U="20b1ab86-01e3-7a21-ffff5f78e2b191bb" Title="O101" Px="5952" Py="4224" Px2="7296" Py2="4920" Cl="141,255,112" Nio="3">
 					<Co K="I1" Nc="1" U="20b1ab86-01e3-7a1e-00ffed5aa5fd7dd5">
 						<In Input="20b1ab79-00b2-6e6f-02ffcf5dac8698b7"/>
 					</Co>
@@ -2188,7 +2250,7 @@
 					</Co>
 					<Co K="Q" U="20b1ab86-01e3-7a20-02ffed5aa5fd7dd5"/>
 				</C>
-				<C Type="Memory" V="175" U="20b1aca3-0132-e7f6-ffff5f78e2b191bb" Title="Éjszakai mód (Ki-Be)" Px="10464" Py="5376" Px2="12576" Py2="5568" Cl="238,238,238" Nio="3" WF="131088" Tp="0">
+				<C Type="Memory" V="175" U="20b1aca3-0132-e7f6-ffff5f78e2b191bb" Title="Éjszakai mód (Ki-Be)" Px="9600" Py="4512" Px2="11712" Py2="4704" Cl="238,238,238" Nio="3" WF="131088" Tp="0">
 					<Co K="Input" Nc="1" U="20b1aca3-0132-e7f3-00ffa0bfbcad516e">
 						<In Input="20b1ab86-01e3-7a20-02ffed5aa5fd7dd5"/>
 					</Co>
@@ -2197,32 +2259,97 @@
 					<IoData Cr="20b0219a-0399-40e6-ffff5f78e2b191bb" Pr="20b05ba6-0301-b2b3-ffff5f78e2b191bb"/>
 					<Display Unit="&lt;v.1&gt;" StateOnly="true"/>
 				</C>
-				<C Type="OutputRef" V="175" U="20b19645-00b3-3e83-ffff5f78e2b191bb" Title="Süllyesztett RGBW LED spot Tree" Px="10656" Py="1248" Px2="12768" Py2="1440" Cl="0,0,0" Nio="2" Ref="20b060c9-03b7-2767-ffff5f78e2b191bb" WF="131072" Analog="true" LinkRefType="185">
+				<C Type="AutoJalousie" V="175" U="20b1b782-01f0-a09b-ffff5f78e2b191bb" Title="Automatikus Árnyékolás" Px="5952" Py="2400" Px2="8640" Py2="4056" Cl="115,224,255" Nio="49" LtE="548518241" WF="16384" Sun="true" SpStates="20b1b782-01f0-a063-ffff82a74b55c28a,20b1b782-01f0-a064-ffff82a74b55c28a,20b1b782-01f0-a065-ffff82a74b55c28a,20b1b782-01f0-a066-ffff82a74b55c28a,20b1b782-01f0-a067-ffff82a74b55c28a,20b1b782-01f0-a068-ffff82a74b55c28a,20b1b782-01f0-a069-ffff82a74b55c28a">
+					<Co K="InputTrigger" U="20b1b782-01f0-a06a-00ff82a74b55c28a"/>
+					<Co K="InputTriggerUp" U="20b1b782-01f0-a06b-01ff82a74b55c28a"/>
+					<Co K="InputTriggerDown" U="20b1b782-01f0-a06c-02ff82a74b55c28a"/>
+					<Co K="EndUp" U="20b1b782-01f0-a06d-03ff82a74b55c28a"/>
+					<Co K="EndDown" U="20b1b782-01f0-a06e-04ff82a74b55c28a"/>
+					<Co K="Shade" U="20b1b782-01f0-a06f-05ff82a74b55c28a"/>
+					<Co K="AutoShade" U="20b1b782-01f0-a070-06ff82a74b55c28a"/>
+					<Co K="EnAutoShade" U="20b1b782-01f0-a071-07ff82a74b55c28a"/>
+					<Co K="ReactAutoShade" Nc="1" U="20b1b782-01f0-a072-08ff82a74b55c28a">
+						<In Input="20b1bdc4-0101-0939-03ffd3381e221f7a"/>
+					</Co>
+					<Co K="Safety" U="20b1b782-01f0-a073-09ff82a74b55c28a"/>
+					<Co K="Window" U="20b1b782-01f0-a074-0aff82a74b55c28a"/>
+					<Co K="Stop" U="20b1b782-01f0-a075-0bff82a74b55c28a"/>
+					<Co K="ManualPosition" U="20b1b782-01f0-a076-0cff82a74b55c28a"/>
+					<Co K="ManualLamelle" U="20b1b782-01f0-a077-0dff82a74b55c28a"/>
+					<Co K="Gesture" Nc="1" U="20b1b782-01f0-a078-0eff82a74b55c28a">
+						<In Input="20b1bb89-01c5-2837-02ff3133086b4b82"/>
+					</Co>
+					<Co K="InputDisable" U="20b1b782-01f0-a079-0fff82a74b55c28a"/>
+					<Co K="Type" Def="1" U="20b1b782-01f0-a07a-10ff82a74b55c28a"/>
+					<Co K="Dir" Def="110" U="20b1b782-01f0-a07b-11ff82a74b55c28a"/>
+					<Co K="TimeEnd" Def="15" U="20b1b782-01f0-a07c-12ff82a74b55c28a"/>
+					<Co K="TimeEndDown" Def="10" U="20b1b782-01f0-a07d-13ff82a74b55c28a"/>
+					<Co K="SO" U="20b1b782-01f0-a07e-14ff82a74b55c28a"/>
+					<Co K="WP" U="20b1b782-01f0-a07f-15ff82a74b55c28a"/>
+					<Co K="AutoShadeEnd" Def="1" U="20b1b782-01f0-a080-16ff82a74b55c28a"/>
+					<Co K="AutMode" Def="1" U="20b1b782-01f0-a081-17ff82a74b55c28a"/>
+					<Co K="MinPulse" Def="3" U="20b1b782-01f0-a082-18ff82a74b55c28a"/>
+					<Co K="DblClk" Def="0.3" U="20b1b782-01f0-a083-19ff82a74b55c28a"/>
+					<Co K="DirTol" Def="85" U="20b1b782-01f0-a084-1aff82a74b55c28a"/>
+					<Co K="DirTol2" Def="85" U="20b1b782-01f0-a085-1bff82a74b55c28a"/>
+					<Co K="AutoShadeTime" Def="120" U="20b1b782-01f0-a086-1cff82a74b55c28a"/>
+					<Co K="SRoff" Def="30" U="20b1b782-01f0-a087-1dff82a74b55c28a"/>
+					<Co K="SSoff" Def="-30" U="20b1b782-01f0-a088-1eff82a74b55c28a"/>
+					<Co K="Width" Def="70" U="20b1b782-01f0-a089-1fff82a74b55c28a"/>
+					<Co K="Space" Def="60" U="20b1b782-01f0-a08a-20ff82a74b55c28a"/>
+					<Co K="Rdd" U="20b1b782-01f0-a08b-21ff82a74b55c28a"/>
+					<Co K="TimeBlock" Def="0.5" U="20b1b782-01f0-a08c-22ff82a74b55c28a"/>
+					<Co K="TurnOffset" Def="0.15" U="20b1b782-01f0-a08d-23ff82a74b55c28a"/>
+					<Co K="Deadtime" U="20b1b782-01f0-a08e-24ff82a74b55c28a"/>
+					<Co K="MinMove" Def="0.4" U="20b1b782-01f0-a08f-25ff82a74b55c28a"/>
+					<Co K="Back" Def="0.8" U="20b1b782-01f0-a090-26ff82a74b55c28a"/>
+					<Co K="OutputUp" U="20b1b782-01f0-a091-27ff82a74b55c28a"/>
+					<Co K="OutputDown" U="20b1b782-01f0-a092-28ff82a74b55c28a"/>
+					<Co K="OutputPos" U="20b1b782-01f0-a093-29ff82a74b55c28a"/>
+					<Co K="OutputLPos" U="20b1b782-01f0-a094-2aff82a74b55c28a"/>
+					<Co K="OutputAutoShade" U="20b1b782-01f0-a095-2bff82a74b55c28a"/>
+					<Co K="OutputSafety" U="20b1b782-01f0-a096-2cff82a74b55c28a"/>
+					<Co K="OutputLock" U="20b1b782-01f0-a097-2dff82a74b55c28a"/>
+					<Co K="OutputCombined" U="20b1b782-01f0-a098-2eff82a74b55c28a"/>
+					<Co K="TargetPos" U="20b1b782-01f0-a099-2fff82a74b55c28a"/>
+					<Co K="OutputAPI" U="20b1b782-01f0-a09a-30ff82a74b55c28a"/>
+					<IoData Visu="true" Cr="20b0219a-039c-40ee-ffff5f78e2b191bb" Pr="20b05ba6-0301-b2b3-ffff5f78e2b191bb"/>
+					<COHist TRK_NE="20" TRK_MAX="100"/>
+				</C>
+				<C Type="OutputRef" V="175" U="20b19645-00b3-3e83-ffff5f78e2b191bb" Title="Süllyesztett RGBW LED spot Tree" Px="9600" Py="1248" Px2="11712" Py2="1440" Cl="0,0,0" Nio="2" Ref="20b060c9-03b7-2767-ffff5f78e2b191bb" WF="131072" Analog="true" LinkRefType="185">
 					<Co K="AI" Nc="1" U="20b19645-00b3-3e81-00ff02f6e238954f">
 						<In Input="20b19645-0079-3e3a-30ff02f6e238954f"/>
 					</Co>
 					<Co K="AQ" U="20b19645-00b3-3e82-01ff02f6e238954f"/>
 				</C>
-				<C Type="OutputRef" V="175" U="20b19645-00cd-3e91-ffff5f78e2b191bb" Title="Irányfény" Px="9600" Py="1632" Px2="11712" Py2="1824" Cl="0,0,0" Nio="2" Ref="20b060ce-0276-2b6f-ffff5f78e2b191bb" WF="131072" LinkRefType="184">
+				<C Type="OutputRef" V="175" U="20b19645-00cd-3e91-ffff5f78e2b191bb" Title="Irányfény" Px="9600" Py="1440" Px2="11712" Py2="1632" Cl="0,0,0" Nio="2" Ref="20b060ce-0276-2b6f-ffff5f78e2b191bb" WF="131072" LinkRefType="184">
 					<Co K="AI" Nc="1" U="20b19645-00cd-3e8f-00ff02f6e238954f">
 						<In Input="20b19645-0079-3e3c-32ff02f6e238954f"/>
 					</Co>
 					<Co K="AQ" U="20b19645-00cd-3e90-01ff02f6e238954f"/>
 				</C>
-				<C Type="OutputRef" V="175" U="20b19645-00aa-3e7d-ffff5f78e2b191bb" Title="Süllyesztett RGBW LED spot Tree" Px="10656" Py="1056" Px2="12768" Py2="1248" Cl="0,0,0" Nio="2" Ref="20b060c5-000a-237f-ffff5f78e2b191bb" WF="131072" Analog="true" LinkRefType="185">
+				<C Type="OutputRef" V="175" U="20b1b774-0259-9815-ffff5f78e2b191bb" Title="Ablak Redőny" Px="9600" Py="3072" Px2="11712" Py2="3264" Cl="0,0,0" Nio="2" Ref="20b0219a-03df-432f-ffff5f78e2b191bb" WF="131072" LinkRefType="63">
+					<Co K="AI" Nc="1" U="20b1b774-0259-9813-00ff4d6438a12317">
+						<In Input="20b1b782-01f0-a092-28ff82a74b55c28a"/>
+					</Co>
+					<Co K="AQ" U="20b1b774-0259-9814-01ff4d6438a12317"/>
+				</C>
+				<C Type="OutputRef" V="175" U="20b1b772-0275-91e8-ffff5f78e2b191bb" Title="Ablak Redőny" Px="9600" Py="2880" Px2="11712" Py2="3072" Cl="0,0,0" Nio="2" Ref="20b0219a-03df-432c-ffff5f78e2b191bb" WF="131072" LinkRefType="63">
+					<Co K="AI" Nc="1" U="20b1b772-0275-91e6-00ffd140a1dfb18d">
+						<In Input="20b1b782-01f0-a091-27ff82a74b55c28a"/>
+					</Co>
+					<Co K="AQ" U="20b1b772-0275-91e7-01ffd140a1dfb18d"/>
+				</C>
+				<C Type="OutputRef" V="175" U="20b19645-00aa-3e7d-ffff5f78e2b191bb" Title="Süllyesztett RGBW LED spot Tree" Px="9600" Py="1056" Px2="11712" Py2="1248" Cl="0,0,0" Nio="2" Ref="20b060c5-000a-237f-ffff5f78e2b191bb" WF="131072" Analog="true" LinkRefType="185">
 					<Co K="AI" Nc="1" U="20b19645-00aa-3e7b-00ff02f6e238954f">
 						<In Input="20b19645-0079-3e39-2fff02f6e238954f"/>
 					</Co>
 					<Co K="AQ" U="20b19645-00aa-3e7c-01ff02f6e238954f"/>
 				</C>
-				<C Type="OutputRef" V="175" U="20b19645-00ba-3e89-ffff5f78e2b191bb" Title="Csillár" Px="9600" Py="1440" Px2="11712" Py2="1632" Cl="0,0,0" Nio="2" Ref="20b0219a-03df-4332-ffff5f78e2b191bb" LinkRefType="63">
-					<Co K="AI" U="20b19645-00ba-3e87-00ff02f6e238954f"/>
-					<Co K="AQ" U="20b19645-00ba-3e88-01ff02f6e238954f"/>
-				</C>
 			</C>
 			<C Type="Page" V="175" U="20b06ac2-01f0-a0d5-ffff5f78e2b191bb" Title="Központi" LtE="548432588" WF="16384">
 				<IoData Cr="20b0219a-0399-40e6-ffff5f78e2b191bb" Pr="20b0219a-0399-40e2-ffff5f78e2b191bb"/>
-				<C Type="InputRef" V="175" U="20b19645-012b-3ef1-ffff5f78e2b191bb" Title="Távollét" Px="768" Py="2016" Px2="2880" Py2="2208" Cl="0,0,0" Nio="4" Ref="20b0219a-0399-40b2-ffff5f78e2b191bb" WF="149504" LinkRefType="21">
+				<C Type="InputRef" V="175" U="20b19645-012b-3ef1-ffff5f78e2b191bb" Title="Távollét" Px="960" Py="5280" Px2="3072" Py2="5472" Cl="0,0,0" Nio="4" Ref="20b0219a-0399-40b2-ffff5f78e2b191bb" WF="133120" LinkRefType="21">
 					<Co K="AI" Nc="1" U="20b19645-012b-3eed-00ffc074418957f0">
 						<In Input="20b0219a-0399-40b1-01ff5f78e2b191bb"/>
 					</Co>
@@ -2230,7 +2357,7 @@
 					<Co K="AQ" U="20b19645-012b-3eef-02ffc074418957f0"/>
 					<Co K="Q" U="20b19645-012b-3ef0-03ffc074418957f0"/>
 				</C>
-				<C Type="InputRef" V="175" U="20b19645-0164-3f07-ffff5f78e2b191bb" Title="Jó éjszakát Háló" Px="3744" Py="960" Px2="5856" Py2="1152" Cl="0,0,0" Nio="4" Ref="20b19645-00fe-3ecb-ffff5f78e2b191bb" WF="182272" LinkRefType="320">
+				<C Type="InputRef" V="175" U="20b19645-0164-3f07-ffff5f78e2b191bb" Title="Jó éjszakát Háló" Px="4416" Py="3552" Px2="6528" Py2="3744" Cl="0,0,0" Nio="4" Ref="20b19645-00fe-3ecb-ffff5f78e2b191bb" WF="133120" LinkRefType="320">
 					<Co K="AI" Nc="1" U="20b19645-0164-3f03-00ffc074418957f0">
 						<In Input="20b19645-00fe-3ec9-01ffc074418957f0"/>
 					</Co>
@@ -2238,7 +2365,7 @@
 					<Co K="AQ" U="20b19645-0164-3f05-02ffc074418957f0"/>
 					<Co K="Q" U="20b19645-0164-3f06-03ffc074418957f0"/>
 				</C>
-				<C Type="InputRef" V="175" U="20b19645-0168-3f10-ffff5f78e2b191bb" Title="Jó éjszakát Háló" Px="8064" Py="1920" Px2="10176" Py2="2112" Cl="0,0,0" Nio="4" Ref="20b19645-00fe-3ecb-ffff5f78e2b191bb" WF="18432" LinkRefType="320">
+				<C Type="InputRef" V="175" U="20b19645-0168-3f10-ffff5f78e2b191bb" Title="Jó éjszakát Háló" Px="8064" Py="4896" Px2="10176" Py2="5088" Cl="0,0,0" Nio="4" Ref="20b19645-00fe-3ecb-ffff5f78e2b191bb" WF="2048" LinkRefType="320">
 					<Co K="AI" Nc="1" U="20b19645-0168-3f0c-00ffc074418957f0">
 						<In Input="20b19645-00fe-3ec9-01ffc074418957f0"/>
 					</Co>
@@ -2246,7 +2373,7 @@
 					<Co K="AQ" U="20b19645-0168-3f0e-02ffc074418957f0"/>
 					<Co K="Q" U="20b19645-0168-3f0f-03ffc074418957f0"/>
 				</C>
-				<C Type="InputRef" V="175" U="20b1acdb-01aa-0598-ffff5f78e2b191bb" Title="Éjszakai mód (Ki-Be)" Px="3744" Py="672" Px2="5856" Py2="864" Cl="0,0,0" Nio="4" Ref="20b1aca3-0132-e7f6-ffff5f78e2b191bb" WF="149504" LinkRefType="320">
+				<C Type="InputRef" V="175" U="20b1acdb-01aa-0598-ffff5f78e2b191bb" Title="Éjszakai mód (Ki-Be)" Px="4416" Py="3744" Px2="6528" Py2="3936" Cl="0,0,0" Nio="4" Ref="20b1aca3-0132-e7f6-ffff5f78e2b191bb" WF="133120" LinkRefType="320">
 					<Co K="AI" Nc="1" U="20b1acdb-01aa-0594-00ff86561d128a8b">
 						<In Input="20b1aca3-0132-e7f4-01ffa0bfbcad516e"/>
 					</Co>
@@ -2254,7 +2381,71 @@
 					<Co K="AQ" U="20b1acdb-01aa-0596-02ff86561d128a8b"/>
 					<Co K="Q" U="20b1acdb-01aa-0597-03ff86561d128a8b"/>
 				</C>
-				<C Type="PushButton" V="175" U="20b19645-0113-3eda-ffff5f78e2b191bb" Title="Éjszaka" Px="8064" Py="576" Px2="10752" Py2="1848" Cl="141,255,112" Nio="9" WF="16384" AutP="304" SpStates="20b19645-0113-3ece-ffffc074418957f0,20b19645-0113-3ecf-ffffc074418957f0,20b19645-0113-3ed0-ffffc074418957f0">
+				<C Type="InputRef" V="175" U="20b1bc48-03cb-75da-ffff5f78e2b191bb" Title="Hőmérséklet" Px="4512" Py="7680" Px2="6624" Py2="7872" Cl="0,0,0" Nio="4" Ref="20b0219a-03e1-4345-ffff5f78e2b191bb" WF="165888" Analog="true" LinkRefType="37">
+					<Co K="AI" Nc="1" U="20b1bc48-03cb-75d6-00ff5aac4fce8d50">
+						<In Input="20b0219a-03e1-4344-00ff686e3aaf70bf"/>
+					</Co>
+					<Co K="I" U="20b1bc48-03cb-75d7-01ff5aac4fce8d50"/>
+					<Co K="AQ" U="20b1bc48-03cb-75d8-02ff5aac4fce8d50"/>
+					<Co K="Q" U="20b1bc48-03cb-75d9-03ff5aac4fce8d50"/>
+				</C>
+				<C Type="InputRef" V="175" U="20b1bca3-0070-d38e-ffff5f78e2b191bb" Title="Internet kapcsolat" Px="4512" Py="7296" Px2="6624" Py2="7488" Cl="0,0,0" Nio="4" Ref="20b0219a-03ab-4181-ffff5f78e2b191bb" WF="133120" LinkRefType="307">
+					<Co K="AI" Nc="1" U="20b1bca3-0070-d38a-00ffbaa563d8dc5e">
+						<In Input="20b0219a-03ab-417f-01ff686e3aaf70bf"/>
+					</Co>
+					<Co K="I" Nc="1" U="20b1bca3-0070-d38b-01ffbaa563d8dc5e">
+						<In Input="20b0219a-03ab-4180-02ff686e3aaf70bf"/>
+					</Co>
+					<Co K="AQ" U="20b1bca3-0070-d38c-02ffbaa563d8dc5e"/>
+					<Co K="Q" U="20b1bca3-0070-d38d-03ffbaa563d8dc5e"/>
+				</C>
+				<C Type="InputRef" V="175" U="20b1bdc4-0159-0973-ffff5f78e2b191bb" Title="Fagyvédelem" Px="4032" Py="9696" Px2="6144" Py2="9888" Cl="0,0,0" Nio="4" Ref="20b1bdc4-0153-0967-ffff5f78e2b191bb" WF="133120" AutP="602" LinkRefType="21">
+					<Co K="AI" Nc="1" U="20b1bdc4-0159-096f-00ff3dd64c9a5132">
+						<In Input="20b1bdc4-0153-0966-01ff3dd64c9a5132"/>
+					</Co>
+					<Co K="I" U="20b1bdc4-0159-0970-01ff3dd64c9a5132"/>
+					<Co K="AQ" U="20b1bdc4-0159-0971-02ff3dd64c9a5132"/>
+					<Co K="Q" U="20b1bdc4-0159-0972-03ff3dd64c9a5132"/>
+				</C>
+				<C Type="InputRef" V="175" U="20b1bdc4-017e-0995-ffff5f78e2b191bb" Title="Eső" Px="4416" Py="1728" Px2="6528" Py2="1920" Cl="0,0,0" Nio="4" Ref="20b0219a-03ac-4186-ffff5f78e2b191bb" WF="133120" AutP="607" LinkRefType="307">
+					<Co K="AI" Nc="1" U="20b1bdc4-017e-0991-00ff3dd64c9a5132">
+						<In Input="20b0219a-03ac-4184-01ff686e3aaf70bf"/>
+					</Co>
+					<Co K="I" Nc="1" U="20b1bdc4-017e-0992-01ff3dd64c9a5132">
+						<In Input="20b0219a-03ac-4185-02ff686e3aaf70bf"/>
+					</Co>
+					<Co K="AQ" U="20b1bdc4-017e-0993-02ff3dd64c9a5132"/>
+					<Co K="Q" U="20b1bdc4-017e-0994-03ff3dd64c9a5132"/>
+				</C>
+				<C Type="InputRef" V="175" U="20b1bdc4-0192-09a0-ffff5f78e2b191bb" Title="Külső hőmérséklet" Px="1344" Py="1056" Px2="3456" Py2="1248" Cl="0,0,0" Nio="4" Ref="20b0219a-03a9-4162-ffff5f78e2b191bb" WF="133120" AutP="608" Analog="true" LinkRefType="307">
+					<Co K="AI" Nc="1" U="20b1bdc4-0192-099c-00ff3dd64c9a5132">
+						<In Input="20b0219a-03a9-4160-01ff686e3aaf70bf"/>
+					</Co>
+					<Co K="I" Nc="1" U="20b1bdc4-0192-099d-01ff3dd64c9a5132">
+						<In Input="20b0219a-03a9-4161-02ff686e3aaf70bf"/>
+					</Co>
+					<Co K="AQ" U="20b1bdc4-0192-099e-02ff3dd64c9a5132"/>
+					<Co K="Q" U="20b1bdc4-0192-099f-03ff3dd64c9a5132"/>
+				</C>
+				<C Type="InputRef" V="175" U="20b1bdc4-019f-09c1-ffff5f78e2b191bb" Title="Viharvédelem" Px="4032" Py="9504" Px2="6144" Py2="9696" Cl="0,0,0" Nio="4" Ref="20b1bdc4-019b-09b5-ffff5f78e2b191bb" WF="133120" AutP="702" LinkRefType="21">
+					<Co K="AI" Nc="1" U="20b1bdc4-019f-09bd-00ff3dd64c9a5132">
+						<In Input="20b1bdc4-019b-09b4-01ff3dd64c9a5132"/>
+					</Co>
+					<Co K="I" U="20b1bdc4-019f-09be-01ff3dd64c9a5132"/>
+					<Co K="AQ" U="20b1bdc4-019f-09bf-02ff3dd64c9a5132"/>
+					<Co K="Q" U="20b1bdc4-019f-09c0-03ff3dd64c9a5132"/>
+				</C>
+				<C Type="InputRef" V="175" U="20b1bdc4-01c6-09e5-ffff5f78e2b191bb" Title="Szélerő" Px="1344" Py="2592" Px2="3456" Py2="2784" Cl="0,0,0" Nio="4" Ref="20b0219a-03aa-416c-ffff5f78e2b191bb" WF="133120" AutP="706" Analog="true" LinkRefType="307">
+					<Co K="AI" Nc="1" U="20b1bdc4-01c6-09e1-00ff3dd64c9a5132">
+						<In Input="20b0219a-03aa-416a-01ff686e3aaf70bf"/>
+					</Co>
+					<Co K="I" Nc="1" U="20b1bdc4-01c6-09e2-01ff3dd64c9a5132">
+						<In Input="20b0219a-03aa-416b-02ff686e3aaf70bf"/>
+					</Co>
+					<Co K="AQ" U="20b1bdc4-01c6-09e3-02ff3dd64c9a5132"/>
+					<Co K="Q" U="20b1bdc4-01c6-09e4-03ff3dd64c9a5132"/>
+				</C>
+				<C Type="PushButton" V="175" U="20b19645-0113-3eda-ffff5f78e2b191bb" Title="Éjszaka" Px="8064" Py="3552" Px2="10752" Py2="4824" Cl="141,255,112" Nio="9" AutP="304" SpStates="20b19645-0113-3ece-ffffc074418957f0,20b19645-0113-3ecf-ffffc074418957f0,20b19645-0113-3ed0-ffffc074418957f0">
 					<Co K="InputTrigger" Nc="1" U="20b19645-0113-3ed1-00ffc074418957f0">
 						<In Input="20b1acdb-01aa-0597-03ff86561d128a8b"/>
 					</Co>
@@ -2274,17 +2465,17 @@
 					<PSD As="-2" Ae="1380" Amin="1" Amax="4" Dmin="30" Dmax="180" V="20"/>
 					<Display Type="1" Unit="&lt;v.1&gt;"/>
 				</C>
-				<C Type="Memory" V="175" U="20b19645-0144-3efa-ffff5f78e2b191bb" Title="Jó éjszakát" Px="11712" Py="1248" Px2="13824" Py2="1440" Cl="238,238,238" Nio="3" WF="147456" AutP="203" Tp="0">
+				<C Type="Memory" V="175" U="20b19645-0144-3efa-ffff5f78e2b191bb" Title="Jó éjszakát" Px="11712" Py="4224" Px2="13824" Py2="4416" Cl="238,238,238" Nio="3" WF="131072" AutP="203" Tp="0">
 					<Co K="Input" Nc="2" U="20b19645-0144-3ef7-00ffc074418957f0">
-						<In Input="20b19645-0168-3f0f-03ffc074418957f0"/>
 						<In Input="20b19645-0113-3ed7-06ffc074418957f0"/>
+						<In Input="20b19645-0168-3f0f-03ffc074418957f0"/>
 					</Co>
 					<Co K="AQ" U="20b19645-0144-3ef8-01ffc074418957f0"/>
 					<Co K="Q" U="20b19645-0144-3ef9-02ffc074418957f0"/>
 					<IoData Cr="20b0219a-0399-40e6-ffff5f78e2b191bb" Pr="20b0219a-0399-40e2-ffff5f78e2b191bb"/>
 					<Display Unit="&lt;v.1&gt;" StateOnly="true"/>
 				</C>
-				<C Type="Memory" V="175" U="20b19645-015a-3f00-ffff5f78e2b191bb" Title="Jó reggelt" Px="11712" Py="1440" Px2="13824" Py2="1632" Cl="238,238,238" Nio="3" WF="147456" AutP="205" Tp="0">
+				<C Type="Memory" V="175" U="20b19645-015a-3f00-ffff5f78e2b191bb" Title="Jó reggelt" Px="11712" Py="4416" Px2="13824" Py2="4608" Cl="238,238,238" Nio="3" WF="131072" AutP="205" Tp="0">
 					<Co K="Input" Nc="1" U="20b19645-015a-3efd-00ffc074418957f0">
 						<In Input="20b19645-0113-3ed8-07ffc074418957f0"/>
 					</Co>
@@ -2293,7 +2484,7 @@
 					<IoData Cr="20b0219a-0399-40e6-ffff5f78e2b191bb" Pr="20b0219a-0399-40e2-ffff5f78e2b191bb"/>
 					<Display Unit="&lt;v.1&gt;" StateOnly="true"/>
 				</C>
-				<C Type="AlarmClock" V="175" U="20b19b45-017c-f3f3-ffff5f78e2b191bb" Title="Ébresztőóra" Px="3840" Py="1344" Px2="6528" Py2="2616" Cl="141,255,112" Nio="26" WF="147456" N="2" SpStates="20b19b45-017c-f3cb-fffffebe0452f787,20b19b45-017c-f3cc-fffffebe0452f787,20b19b45-017c-f3cd-fffffebe0452f787,20b19b45-017c-f3ce-fffffebe0452f787,20b19b45-017c-f3cf-fffffebe0452f787,20b19b45-017c-f3d0-fffffebe0452f787,20b19b45-017c-f3d1-fffffebe0452f787,20b19b45-017c-f3d2-fffffebe0452f787,20b19b45-017c-f3d3-fffffebe0452f787,20b19b45-017c-f3d4-fffffebe0452f787,20b19b45-017c-f3d5-fffffebe0452f787,20b19b45-017c-f3d6-fffffebe0452f787,20b19b45-017c-f3d7-fffffebe0452f787,20b19b45-017c-f3d8-fffffebe0452f787">
+				<C Type="AlarmClock" V="175" U="20b19b45-017c-f3f3-ffff5f78e2b191bb" Title="Ébresztőóra" Px="4032" Py="4608" Px2="6720" Py2="5880" Cl="141,255,112" Nio="26" WF="131072" N="2" SpStates="20b19b45-017c-f3cb-fffffebe0452f787,20b19b45-017c-f3cc-fffffebe0452f787,20b19b45-017c-f3cd-fffffebe0452f787,20b19b45-017c-f3ce-fffffebe0452f787,20b19b45-017c-f3cf-fffffebe0452f787,20b19b45-017c-f3d0-fffffebe0452f787,20b19b45-017c-f3d1-fffffebe0452f787,20b19b45-017c-f3d2-fffffebe0452f787,20b19b45-017c-f3d3-fffffebe0452f787,20b19b45-017c-f3d4-fffffebe0452f787,20b19b45-017c-f3d5-fffffebe0452f787,20b19b45-017c-f3d6-fffffebe0452f787,20b19b45-017c-f3d7-fffffebe0452f787,20b19b45-017c-f3d8-fffffebe0452f787">
 					<Co K="Acknowledge" U="20b19b45-017c-f3d9-00fffebe0452f787"/>
 					<Co K="Snooze" U="20b19b45-017c-f3da-01fffebe0452f787"/>
 					<Co K="Deactivate" U="20b19b45-017c-f3db-02fffebe0452f787"/>
@@ -2326,11 +2517,168 @@
 					<AlarmClock Name="Alapértelmezett jelzés" Time="21600" Modes="1023" Int="true" U="20b19b45-017c-f3c9-fffffebe0452f787"/>
 					<AlarmClock Id="1" Name="Ébresztőóra" Time="25200" Modes="248" U="20b19b45-017c-f3ca-fffffebe0452f787"/>
 				</C>
-				<C Type="OutputRef" V="175" U="20b1a526-00bd-2b78-ffff5f78e2b191bb" Title="Éjszaka" Px="11712" Py="1056" Px2="13824" Py2="1248" Cl="0,0,0" Nio="2" Ref="20b19645-0077-3dac-ffff5f78e2b191bb" WF="147456" LinkRefType="21">
+				<C Type="AnalogMultiplexer2" V="175" U="20b1bc6f-00e6-9517-ffff5f78e2b191bb" Title="O122" Px="7584" Py="7008" Px2="8928" Py2="8088" Cl="141,255,112" Nio="5">
+					<Co K="Select" Nc="1" U="20b1bc6f-00e6-9512-00ff05cc356a68c7">
+						<In Input="20b1bca3-0070-d38c-02ffbaa563d8dc5e"/>
+					</Co>
+					<Co K="Input1" U="20b1bc6f-00e6-9513-01ff05cc356a68c7"/>
+					<Co K="Input2" Nc="1" U="20b1bc6f-00e6-9514-02ff05cc356a68c7">
+						<In Input="20b1bc48-03cb-75d8-02ff5aac4fce8d50"/>
+					</Co>
+					<Co K="InputDisable" U="20b1bc6f-00e6-9515-03ff05cc356a68c7"/>
+					<Co K="AQ" U="20b1bc6f-00e6-9516-04ff05cc356a68c7"/>
+				</C>
+				<C Type="CentralShade" V="175" U="20b1bdc4-013a-0955-ffff5f78e2b191bb" Title="Központi árnyékolás" Px="7104" Py="8640" Px2="9792" Py2="10296" Cl="115,224,255" Nio="18" AutP="801" rec="20b1b782-01f0-a09b-ffff5f78e2b191bb" SpStates="20b1bdc4-013a-0941-ffff3dd64c9a5132,20b1bdc4-013a-0942-ffff3dd64c9a5132">
+					<Co K="InputTrigger" U="20b1bdc4-013a-0943-00ff3dd64c9a5132"/>
+					<Co K="InputTriggerUp" U="20b1bdc4-013a-0944-01ff3dd64c9a5132"/>
+					<Co K="InputTriggerDown" U="20b1bdc4-013a-0945-02ff3dd64c9a5132"/>
+					<Co K="EndUp" U="20b1bdc4-013a-0946-03ff3dd64c9a5132"/>
+					<Co K="EndDown" U="20b1bdc4-013a-0947-04ff3dd64c9a5132"/>
+					<Co K="Shade" U="20b1bdc4-013a-0948-05ff3dd64c9a5132"/>
+					<Co K="AutoShade" U="20b1bdc4-013a-0949-06ff3dd64c9a5132"/>
+					<Co K="EnAutoShade" U="20b1bdc4-013a-094a-07ff3dd64c9a5132"/>
+					<Co K="ReactAutoShade" U="20b1bdc4-013a-094b-08ff3dd64c9a5132"/>
+					<Co K="Safety" Nc="1" U="20b1bdc4-013a-094c-09ff3dd64c9a5132">
+						<In Input="20b1bdc4-019f-09bf-02ff3dd64c9a5132"/>
+					</Co>
+					<Co K="Stop" Nc="1" U="20b1bdc4-013a-094d-0aff3dd64c9a5132">
+						<In Input="20b1bdc4-0159-0971-02ff3dd64c9a5132"/>
+					</Co>
+					<Co K="ManualPosition" U="20b1bdc4-013a-094e-0bff3dd64c9a5132"/>
+					<Co K="ManualLamelle" U="20b1bdc4-013a-094f-0cff3dd64c9a5132"/>
+					<Co K="Gesture" U="20b1bdc4-013a-0950-0dff3dd64c9a5132"/>
+					<Co K="InputDisable" U="20b1bdc4-013a-0951-0eff3dd64c9a5132"/>
+					<Co K="OutOpen" U="20b1bdc4-013a-0952-0fff3dd64c9a5132"/>
+					<Co K="OutClose" U="20b1bdc4-013a-0953-10ff3dd64c9a5132"/>
+					<Co K="OutputAPI" U="20b1bdc4-013a-0954-11ff3dd64c9a5132"/>
+					<IoData Visu="true" Cr="20b0219a-039c-40ee-ffff5f78e2b191bb" Pr="20b0219a-0399-40e2-ffff5f78e2b191bb" Rating="1"/>
+					<Display Unit="&lt;v.1&gt;"/>
+				</C>
+				<C Type="PushButton" V="175" U="20b1bdc4-0153-0963-ffff5f78e2b191bb" Title="Fagyvédelem" Px="12096" Py="576" Px2="14784" Py2="1848" Cl="115,224,255" Nio="9" AutP="601" SpStates="20b1bdc4-0153-0957-ffff3dd64c9a5132,20b1bdc4-0153-0958-ffff3dd64c9a5132,20b1bdc4-0153-0959-ffff3dd64c9a5132" NTXT="A fagyvédelem automatikusan bekapcsol, ha a külső hőmérséklet 1°C alá csökken. A rendszer így védi az árnyékolómotorokat jegesedés esetén.
+A fagyvédelmet a rendszer 10°C felett automatikusan kikapcsolja.
+A kapcsoló használatával a letiltott árnyékolóvezérlést kézzel újra engedélyezheted.">
+					<Co K="InputTrigger" U="20b1bdc4-0153-095a-00ff3dd64c9a5132"/>
+					<Co K="On" Nc="1" U="20b1bdc4-0153-095b-01ff3dd64c9a5132">
+						<In Input="20b1bdc4-016d-097f-03ff3dd64c9a5132"/>
+					</Co>
+					<Co K="Reset" Nc="1" U="20b1bdc4-0153-095c-02ff3dd64c9a5132">
+						<In Input="20b1bdc4-0176-098c-07ff3dd64c9a5132"/>
+					</Co>
+					<Co K="InputDisable" U="20b1bdc4-0153-095d-03ff3dd64c9a5132"/>
+					<Co K="Remanence" Inv="true" U="20b1bdc4-0153-095e-04ff3dd64c9a5132"/>
+					<Co K="Q" U="20b1bdc4-0153-095f-05ff3dd64c9a5132"/>
+					<Co K="Qon" U="20b1bdc4-0153-0960-06ff3dd64c9a5132"/>
+					<Co K="Qoff" U="20b1bdc4-0153-0961-07ff3dd64c9a5132"/>
+					<Co K="OutputAPI" U="20b1bdc4-0153-0962-08ff3dd64c9a5132"/>
+					<IoData Visu="true" Cr="20b0219a-039c-40ee-ffff5f78e2b191bb" Pr="20b0219a-0399-40e2-ffff5f78e2b191bb" Rating="1" IconV="0000020f-00ff-0000-0000000000000000"/>
+					<PSD As="-2" Ae="1380" Amin="1" Amax="4" Dmin="30" Dmax="180" V="20"/>
+					<Display Type="1" Unit="&lt;v.1&gt;"/>
+				</C>
+				<C Type="And" V="175" U="20b1bdc4-015d-097a-ffff5f78e2b191bb" Title="O127" Px="7488" Py="768" Px2="8832" Py2="1464" Cl="141,255,112" Nio="3" AutP="606">
+					<Co K="I1" Nc="1" U="20b1bdc4-015d-0977-00ff3dd64c9a5132">
+						<In Input="20b1bdc4-0176-098a-05ff3dd64c9a5132"/>
+					</Co>
+					<Co K="I2" Nc="1" U="20b1bdc4-015d-0978-01ff3dd64c9a5132">
+						<In Input="20b1bdc4-017e-0993-02ff3dd64c9a5132"/>
+					</Co>
+					<Co K="Q" U="20b1bdc4-015d-0979-02ff3dd64c9a5132"/>
+				</C>
+				<C Type="EdgeDetection" V="175" U="20b1bdc4-016d-0981-ffff5f78e2b191bb" Title="O128" Px="9792" Py="768" Px2="11136" Py2="1656" Cl="141,255,112" Nio="5" AutP="611">
+					<Co K="Input" Nc="1" U="20b1bdc4-016d-097c-00ff3dd64c9a5132">
+						<In Input="20b1bdc4-015d-0979-02ff3dd64c9a5132"/>
+					</Co>
+					<Co K="PulseTime" Def="1" U="20b1bdc4-016d-097d-01ff3dd64c9a5132"/>
+					<Co K="Edge" U="20b1bdc4-016d-097e-02ff3dd64c9a5132"/>
+					<Co K="RisingEdge" U="20b1bdc4-016d-097f-03ff3dd64c9a5132"/>
+					<Co K="FallingEdge" U="20b1bdc4-016d-0980-04ff3dd64c9a5132"/>
+				</C>
+				<C Type="AnalogThresholdTrigger" V="175" U="20b1bdc4-0176-098d-ffff5f78e2b191bb" Title="O129" Px="4416" Py="768" Px2="5760" Py2="1656" Cl="141,255,112" Nio="8" WF="131072" AutP="605">
+					<Co K="Input" Nc="1" U="20b1bdc4-0176-0985-00ff3dd64c9a5132">
+						<In Input="20b1bdc4-0192-099e-02ff3dd64c9a5132"/>
+					</Co>
+					<Co K="On" Def="1" U="20b1bdc4-0176-0986-01ff3dd64c9a5132"/>
+					<Co K="Off" Def="10" U="20b1bdc4-0176-0987-02ff3dd64c9a5132"/>
+					<Co K="Remanence" Inv="true" U="20b1bdc4-0176-0988-03ff3dd64c9a5132"/>
+					<Co K="PulseTime" Def="1" U="20b1bdc4-0176-0989-04ff3dd64c9a5132"/>
+					<Co K="Q" U="20b1bdc4-0176-098a-05ff3dd64c9a5132"/>
+					<Co K="RisingEdge" U="20b1bdc4-0176-098b-06ff3dd64c9a5132"/>
+					<Co K="FallingEdge" U="20b1bdc4-0176-098c-07ff3dd64c9a5132"/>
+				</C>
+				<C Type="PushButton" V="175" U="20b1bdc4-0199-09b1-ffff5f78e2b191bb" Title="Viharvédelem" Px="11328" Py="2112" Px2="14016" Py2="3384" Cl="115,224,255" Nio="9" AutP="701" SpStates="20b1bdc4-0199-09a5-ffff3dd64c9a5132,20b1bdc4-0199-09a6-ffff3dd64c9a5132,20b1bdc4-0199-09a7-ffff3dd64c9a5132" NTXT="A viharvédelem nagy szél esetén automatikusan bekapcsol.
+A viharvédelmet kikapcsolja a rendszer, ha a szélerő újra a beállított határérték alá csökken.
+A kapcsoló használatával a letiltott árnyékolóvezérlést kézzel újra engedélyezheted.">
+					<Co K="InputTrigger" U="20b1bdc4-0199-09a8-00ff3dd64c9a5132"/>
+					<Co K="On" Nc="1" U="20b1bdc4-0199-09a9-01ff3dd64c9a5132">
+						<In Input="20b1bdc4-01b3-09c8-03ff3dd64c9a5132"/>
+					</Co>
+					<Co K="Reset" Nc="1" U="20b1bdc4-0199-09aa-02ff3dd64c9a5132">
+						<In Input="20b1bdc4-01b3-09c9-04ff3dd64c9a5132"/>
+					</Co>
+					<Co K="InputDisable" U="20b1bdc4-0199-09ab-03ff3dd64c9a5132"/>
+					<Co K="Remanence" Inv="true" U="20b1bdc4-0199-09ac-04ff3dd64c9a5132"/>
+					<Co K="Q" U="20b1bdc4-0199-09ad-05ff3dd64c9a5132"/>
+					<Co K="Qon" U="20b1bdc4-0199-09ae-06ff3dd64c9a5132"/>
+					<Co K="Qoff" U="20b1bdc4-0199-09af-07ff3dd64c9a5132"/>
+					<Co K="OutputAPI" U="20b1bdc4-0199-09b0-08ff3dd64c9a5132"/>
+					<IoData Visu="true" Cr="20b0219a-039c-40ee-ffff5f78e2b191bb" Pr="20b0219a-0399-40e2-ffff5f78e2b191bb" Rating="1" IconV="00000211-00ff-0000-0000000000000000"/>
+					<PSD As="-2" Ae="1380" Amin="1" Amax="4" Dmin="30" Dmax="180" V="20"/>
+					<Display Type="1" Unit="&lt;v.1&gt;"/>
+				</C>
+				<C Type="EdgeDetection" V="175" U="20b1bdc4-01b3-09ca-ffff5f78e2b191bb" Title="O134" Px="9024" Py="2304" Px2="10368" Py2="3192" Cl="141,255,112" Nio="5" AutP="704">
+					<Co K="Input" Nc="1" U="20b1bdc4-01b3-09c5-00ff3dd64c9a5132">
+						<In Input="20b1bdc4-01c0-09dc-04ff3dd64c9a5132"/>
+					</Co>
+					<Co K="PulseTime" Def="1" U="20b1bdc4-01b3-09c6-01ff3dd64c9a5132"/>
+					<Co K="Edge" U="20b1bdc4-01b3-09c7-02ff3dd64c9a5132"/>
+					<Co K="RisingEdge" U="20b1bdc4-01b3-09c8-03ff3dd64c9a5132"/>
+					<Co K="FallingEdge" U="20b1bdc4-01b3-09c9-04ff3dd64c9a5132"/>
+				</C>
+				<C Type="AnalogThresholdTrigger" V="175" U="20b1bdc4-01bf-09d6-ffff5f78e2b191bb" Title="O135" Px="4416" Py="2304" Px2="5760" Py2="3192" Cl="141,255,112" Nio="8" WF="131072" AutP="705">
+					<Co K="Input" Nc="1" U="20b1bdc4-01bf-09ce-00ff3dd64c9a5132">
+						<In Input="20b1bdc4-01c6-09e3-02ff3dd64c9a5132"/>
+					</Co>
+					<Co K="On" Def="45" U="20b1bdc4-01bf-09cf-01ff3dd64c9a5132"/>
+					<Co K="Off" Def="30" U="20b1bdc4-01bf-09d0-02ff3dd64c9a5132"/>
+					<Co K="Remanence" Inv="true" U="20b1bdc4-01bf-09d1-03ff3dd64c9a5132"/>
+					<Co K="PulseTime" Def="1" U="20b1bdc4-01bf-09d2-04ff3dd64c9a5132"/>
+					<Co K="Q" U="20b1bdc4-01bf-09d3-05ff3dd64c9a5132"/>
+					<Co K="RisingEdge" U="20b1bdc4-01bf-09d4-06ff3dd64c9a5132"/>
+					<Co K="FallingEdge" U="20b1bdc4-01bf-09d5-07ff3dd64c9a5132"/>
+				</C>
+				<C Type="OffDelay" V="175" U="20b1bdc4-01c0-09dd-ffff5f78e2b191bb" Title="O136" Px="6720" Py="2304" Px2="8064" Py2="3000" Cl="141,255,112" Nio="5" AutP="708">
+					<Co K="InputTrigger" Nc="1" U="20b1bdc4-01c0-09d8-00ff3dd64c9a5132">
+						<In Input="20b1bdc4-01bf-09d3-05ff3dd64c9a5132"/>
+					</Co>
+					<Co K="Reset" U="20b1bdc4-01c0-09d9-01ff3dd64c9a5132"/>
+					<Co K="Remanence" Inv="true" U="20b1bdc4-01c0-09da-02ff3dd64c9a5132"/>
+					<Co K="Time" Def="2700" U="20b1bdc4-01c0-09db-03ff3dd64c9a5132"/>
+					<Co K="Q" U="20b1bdc4-01c0-09dc-04ff3dd64c9a5132"/>
+				</C>
+				<C Type="Text" V="175" U="20b1bdc4-0191-099a-ffff5f78e2b191bb" Title="Feladat" Px="-377" Py="1751" Px2="4833" Py2="2215" Cl="255,200,100" AutP="609" Text="Varázsló
+Vedd figyelembe, hogy ehhez időjárás előfizetésre lesz szükséged!" Td="true"/>
+				<C Type="OutputRef" V="175" U="20b1bdc4-0154-096b-ffff5f78e2b191bb" Title="Fagyvédelem" Px="15744" Py="1056" Px2="17856" Py2="1248" Cl="0,0,0" Nio="2" Ref="20b1bdc4-0153-0967-ffff5f78e2b191bb" WF="131072" AutP="603" LinkRefType="21">
+					<Co K="AI" Nc="1" U="20b1bdc4-0154-0969-00ff3dd64c9a5132">
+						<In Input="20b1bdc4-0153-095f-05ff3dd64c9a5132"/>
+					</Co>
+					<Co K="AQ" U="20b1bdc4-0154-096a-01ff3dd64c9a5132"/>
+				</C>
+				<C Type="OutputRef" V="175" U="20b1bc37-010b-696e-ffff5f78e2b191bb" Title="Külső hőmérséklet" Px="10080" Py="7296" Px2="12192" Py2="7488" Cl="0,0,0" Nio="2" Ref="20b0219a-03a9-4162-ffff5f78e2b191bb" WF="131072" Analog="true" LinkRefType="307">
+					<Co K="AI" Nc="1" U="20b1bc37-010b-696c-00ff613ab793b326">
+						<In Input="20b1bc6f-00e6-9516-04ff05cc356a68c7"/>
+					</Co>
+					<Co K="AQ" U="20b1bc37-010b-696d-01ff613ab793b326"/>
+				</C>
+				<C Type="OutputRef" V="175" U="20b1a526-00bd-2b78-ffff5f78e2b191bb" Title="Éjszaka" Px="11712" Py="4032" Px2="13824" Py2="4224" Cl="0,0,0" Nio="2" Ref="20b19645-0077-3dac-ffff5f78e2b191bb" WF="131072" LinkRefType="21">
 					<Co K="AI" Nc="1" U="20b1a526-00bd-2b76-00ff93c3400f7d8e">
 						<In Input="20b19645-0113-3ed6-05ffc074418957f0"/>
 					</Co>
 					<Co K="AQ" U="20b1a526-00bd-2b77-01ff93c3400f7d8e"/>
+				</C>
+				<C Type="OutputRef" V="175" U="20b1bdc4-019c-09b9-ffff5f78e2b191bb" Title="Viharvédelem" Px="14976" Py="2592" Px2="17088" Py2="2784" Cl="0,0,0" Nio="2" Ref="20b1bdc4-019b-09b5-ffff5f78e2b191bb" WF="131072" AutP="703" LinkRefType="21">
+					<Co K="AI" Nc="1" U="20b1bdc4-019b-09b7-00ff3dd64c9a5132">
+						<In Input="20b1bdc4-0199-09ad-05ff3dd64c9a5132"/>
+					</Co>
+					<Co K="AQ" U="20b1bdc4-019b-09b8-01ff3dd64c9a5132"/>
 				</C>
 			</C>
 			<C Type="Page" V="175" U="20b06ab3-02aa-99b2-ffff5f78e2b191bb" Title="Kültér" LtE="548432569" WF="16384">
